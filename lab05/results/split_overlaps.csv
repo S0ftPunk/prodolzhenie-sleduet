@@ -1,0 +1,4 @@
+﻿comparison,id,id_values,story_id,story_id_values,revision_url,revision_url_values,sha256,sha256_values,source_id,source_id_values,author_credit,author_credit_values
+train / validation,0,,0,,0,,0,,2,s02; s03,2,newsru.com; участники русских викиновостей; voa news; участники русских викиновостей
+train / test,0,,0,,0,,0,,3,s01; s02; s03,2,newsru.com; участники русских викиновостей; участники русских викиновостей
+validation / test,0,,0,,0,,0,,2,s02; s03,1,newsru.com; участники русских викиновостей

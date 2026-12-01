@@ -1,0 +1,12 @@
+{
+  "pilot_pairs": 12,
+  "pass_a": 0,
+  "pass_b": 0,
+  "paired": 0,
+  "distribution_a": {},
+  "distribution_b": {},
+  "agreement": null,
+  "final_labels": 0,
+  "unresolved": 12,
+  "control_status": "pending"
+}

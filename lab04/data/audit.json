@@ -1,0 +1,83 @@
+{
+  "raw": 24,
+  "clean": 24,
+  "excluded_after_ingestion": 0,
+  "groups": 14,
+  "by_source": {
+    "S01": 4,
+    "S03": 13,
+    "S02": 4,
+    "S04": 1,
+    "S05": 1,
+    "S06": 1
+  },
+  "by_topic": {
+    "спорт": 4,
+    "политика": 4,
+    "технологии": 4,
+    "развлечения": 4,
+    "медиа": 4,
+    "бьюти": 4
+  },
+  "by_split": {
+    "train": 12,
+    "validation": 6,
+    "test": 6
+  },
+  "topics_by_split": {
+    "train": {
+      "спорт": 2,
+      "политика": 2,
+      "технологии": 2,
+      "развлечения": 2,
+      "медиа": 2,
+      "бьюти": 2
+    },
+    "validation": {
+      "спорт": 2,
+      "политика": 2,
+      "бьюти": 2
+    },
+    "test": {
+      "технологии": 2,
+      "развлечения": 2,
+      "медиа": 2
+    }
+  },
+  "date_min": "2004-09-14",
+  "date_max": "2021-06-02",
+  "synthetic_count": 0,
+  "ai_rewritten_count": 0,
+  "missing_text": 0,
+  "missing_date": 0,
+  "text_chars_total": 57804,
+  "text_chars_min": 453,
+  "text_chars_max": 12763,
+  "checks": [
+    {
+      "comparison": "train / validation",
+      "common_id": 0,
+      "common_story_id": 0,
+      "common_revision_url": 0,
+      "common_sha256": 0
+    },
+    {
+      "comparison": "train / test",
+      "common_id": 0,
+      "common_story_id": 0,
+      "common_revision_url": 0,
+      "common_sha256": 0
+    },
+    {
+      "comparison": "validation / test",
+      "common_id": 0,
+      "common_story_id": 0,
+      "common_revision_url": 0,
+      "common_sha256": 0
+    }
+  ],
+  "max_cross_split_jaccard": 0.0,
+  "cross_split_pairs_above_065": [],
+  "expert_labels_count": 0,
+  "model_trained": false
+}

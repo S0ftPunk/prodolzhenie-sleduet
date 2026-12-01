@@ -1,0 +1,43 @@
+{
+  "python": "3.12.14",
+  "implementation": "CPython",
+  "platform": "Windows",
+  "external_dependencies": [],
+  "command": "python -m baseline evaluate",
+  "data_version": "1.2-annotation-draft",
+  "split_counts": {
+    "train": 12,
+    "validation": 6,
+    "test": 6
+  },
+  "train_vocabulary_size": 2368,
+  "settings": {
+    "model": "tf-idf-cosine",
+    "fields": [
+      "title",
+      "text"
+    ],
+    "tokenization": "LR6: lowercase, ё to е, [а-яa-z0-9]+",
+    "tf": "1 + ln(count)",
+    "idf": "1 + ln((1 + train_size) / (1 + document_frequency))",
+    "fit_split": "train",
+    "evaluation_split": "validation",
+    "primary_k": 5,
+    "additional_k": 3,
+    "minimum_similarity": 0,
+    "tie_break": "article ID ascending",
+    "binary_relevance_grade": 2,
+    "ndcg_gain": "2**grade - 1",
+    "seed": null
+  },
+  "settings_sha256": "6cfff9c7448a70c1c5bd1e96e9b9de619144f12c6c4e6f7cbfc69abf6cdf6a7d",
+  "sha256": {
+    "input_lr6/clean.json": "ef62e468e2be5fb7ca6058c4dee65b56f66ee7d105a2e70f39153c7a8508ef1a",
+    "input_lr6/split.json": "da90c9239410571036845eae38aa48b26f2de1798edf4a34e350d51003c23d66",
+    "input_lr6/data_card.json": "f7dd9071584862c4e0d78e8ce0d6610fd96003a7eae6c5ce172b422454c827bc",
+    "input_lr6/lr6_pipeline.py": "13bfb2145cb5e92135cefc9ba9588ea86bf76953b011576166c090f5b4bdfe1e",
+    "input_lr6/annotation_guideline.md": "220cc5739c09b7d8c746f84527d5bacfd605bd9a0435bfd5dcd59b30a264cf79",
+    "relevance_validation.json": "14865440990919fefa4e955d170d59a78d2b48d7d33fe128a632cb0eadd393f8",
+    "baseline.py": "a0bd05eb75c580461f90447ea5ceaf8bd7ce47a7d1881e2143ae3aa244af0b99"
+  }
+}

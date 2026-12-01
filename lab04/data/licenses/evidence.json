@@ -1,0 +1,179 @@
+{
+  "checked_at": "2026-11-25",
+  "pages": [
+    {
+      "pageid": 1403,
+      "ns": 4,
+      "title": "Викиновости:Авторское право",
+      "revisions": [
+        {
+          "revid": 17972190,
+          "parentid": 16860514,
+          "timestamp": "2026-05-05T14:23:03Z",
+          "slots": {
+            "main": {
+              "contentmodel": "wikitext",
+              "contentformat": "text/x-wiki",
+              "content": "{{Policy nav1}}{{shortcut|ВН:АП}}__NOTOC__\n{{Внимание|'''Не добавляйте в Викиновости материалы, защищённые авторским правом по несовместимым лицензиям.'''<br>Нарушающие авторское право материалы будут безусловно удалены.}}\n: ''См. также [[Авторское право|новости об авторском праве]]''.\n'''Все материалы, опубликованные в Викиновостях, можно использовать полностью или частично при условии ссылки на источник''' — они распространяются на условиях лицензии '''[http://creativecommons.org/licenses/by/4.0/deed.ru Creative Commons Attribution 4.0] (CC-BY 4.0; [http://creativecommons.org/licenses/by/4.0/legalcode полный текст])''', если не указаны иные совместимые свободные лицензии <small>(публикации до 26.02.2025 распространяются по лицензии CC-BY версии 2.5, если не указано иное)</small>. Если в тексте, шаблонах, в разделе ссылок на источники или иным способом указаны другие лицензии на используемый текст или его часть, вы также должны выполнить их требования. Эти условия не распространяются на видео, изображения и аудио, которые фактически находятся на [[Викисклад]]е и лицензируются на других условиях (смотрите описание каждого медиафайла).\n\n== Кратко ==\nНиже приводится предельно сжатое описание лицензии CC-BY 4.0. Перед использованием материалов Викиновостей обязательно ознакомьтесь с [http://creativecommons.org/licenses/by/2.5/legalcode полным текстом лицензионного договора] и выполните все указанные в нём требования.\n\n=== Вы можете ===\n{| style=\"font-size:larger\"\n |[[Файл:Share.svg|35px|class=skin-invert]]\n | '''Делиться''' — копировать и распространять работу.\n |-\n |[[Файл:Remix.svg|35px|class=skin-invert]]\n | '''Изменять''' — адаптировать работу.\n |}\n\n=== На следующих условиях ===\n{| style=\"font-size:larger\"\n|-\n|[[Файл:Cc-by new.svg|35px|class=skin-invert]]\n| '''Указывать автора''' — вы должны указать правообладателя (авторов) определённым ими образом. <small>Вы можете перепечатать текст полностью или частично. При множественном частичном использовании указывайте автора в каждом отдельно процитированном фрагменте текста.</small>\n|-\n|colspan=\"2\"|'''Никаких дополнительных ограничений''' — вы не можете применять юридические условия или технические меры, которые ограничивают других в выполнении действий, разрешённых лицензией.\n|}\n\n== Дополнительные замечания ==\nВо время любого использования работы под этой лицензией вы должны указать, на каких условиях она распространяется. Лучший вариант — создать ссылку на [http://creativecommons.org/licenses/by/4.0/ страницу лицензии на сайте CC].\n\nЕсли вы являетесь автором защищённого авторским правом текста и хотите его передать Викиновостям на условиях свободной лицензии, пожалуйста, следуйте инструкциям на странице [[c:COM:VRT/ru|VRT]].\n\n== Ссылки ==\n* [http://creativecommons.org/licenses/by/4.0/deed.ru Короткое описание лицензии].\n* [http://creativecommons.org/licenses/by/4.0/legalcode Полный текст лицензионного договора].\n\n{{-}}\n\n{{Служебная информация}}\n\n[[Категория:Викиновости:Справка]]\n[[Категория:Авторское право]]"
+            }
+          }
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "ru",
+      "pagelanguagehtmlcode": "ru",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-05-05T14:53:35Z",
+      "lastrevid": 17972190,
+      "length": 4880,
+      "fullurl": "https://ru.wikinews.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8:%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE",
+      "editurl": "https://ru.wikinews.org/w/index.php?title=%D0%92%D0%B8%D0%BA%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8:%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE&action=edit",
+      "canonicalurl": "https://ru.wikinews.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8:%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE"
+    },
+    {
+      "pageid": 4696,
+      "ns": 10,
+      "title": "Шаблон:VOA",
+      "revisions": [
+        {
+          "revid": 17498626,
+          "parentid": 17498617,
+          "timestamp": "2026-04-16T11:51:20Z",
+          "slots": {
+            "main": {
+              "contentmodel": "wikitext",
+              "contentformat": "text/x-wiki",
+              "content": "{{Содержит материалы\n| источник  = [[:Категория:Голос Америки|VOA News]]\n| лого      = [[Файл:VOA logo.svg|left|80px|Логотип VOA News|link=Категория:Голос Америки|class=skin-invert]]\n| лицензия  = pd\n| уточнение = \n| ссылка    = {{{url|}}}\n| название  = {{{title|}}}\n| автор     = {{{author|}}}\n}}{{#if:{{{nocat|}}}||{{#if:{{NAMESPACE}}||[[Категория:Материалы VOA News]]}}}}<noinclude>\n{{doc}}\n</noinclude>"
+            }
+          }
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "ru",
+      "pagelanguagehtmlcode": "ru",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-04-19T09:05:08Z",
+      "lastrevid": 17498626,
+      "length": 542,
+      "fullurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:VOA",
+      "editurl": "https://ru.wikinews.org/w/index.php?title=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:VOA&action=edit",
+      "canonicalurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:VOA"
+    },
+    {
+      "pageid": 19310,
+      "ns": 10,
+      "title": "Шаблон:Panarmenian.net",
+      "revisions": [
+        {
+          "revid": 17818693,
+          "parentid": 17816642,
+          "timestamp": "2026-04-29T18:16:17Z",
+          "slots": {
+            "main": {
+              "contentmodel": "wikitext",
+              "contentformat": "text/x-wiki",
+              "content": "{{Содержит материалы\n| источник = [[:Категория:Материалы PanARMENIAN.Net|PanARMENIAN.Net]]\n| лого     = [[Файл:Panarmenian.net logotype.gif|150px|class=skin-invert|link=:Категория:Материалы PanARMENIAN.Net]]\n| лицензия = cc by 3.0\n| ссылка   = {{{url|}}}\n| название = {{{title|}}}\n| автор    = {{{author|}}}\n}}{{#if:{{{nocat|}}}||{{#if:{{NAMESPACE}}||[[Категория:Материалы PanARMENIAN.Net]]}}}}<noinclude>{{Doc}}</noinclude>"
+            }
+          }
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "ru",
+      "pagelanguagehtmlcode": "ru",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-04-29T18:16:18Z",
+      "lastrevid": 17818693,
+      "length": 538,
+      "fullurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:Panarmenian.net",
+      "editurl": "https://ru.wikinews.org/w/index.php?title=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:Panarmenian.net&action=edit",
+      "canonicalurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:Panarmenian.net"
+    },
+    {
+      "pageid": 353485,
+      "ns": 10,
+      "title": "Шаблон:ОВД-Инфо",
+      "revisions": [
+        {
+          "revid": 17817898,
+          "parentid": 992763,
+          "timestamp": "2026-04-29T17:50:39Z",
+          "slots": {
+            "main": {
+              "contentmodel": "wikitext",
+              "contentformat": "text/x-wiki",
+              "content": "{| style=\"width:100%; text-align:center; border:1px solid #a2a9b1\" class=\"plainlinks\"\n|-\n| style=\"min-width:60px\" | [[File:OVD-Info logo white.png|60px|link=https://ovdinfo.org/]]\n|Эта статья содержит материалы из статьи ''«[{{{url}}} {{{title}}}]»'', опубликованной на сайте '''[[:Категория:Материалы ОВД-Инфо|ОВД-Инфо]]''' и распространяющейся на условиях лицензии ''[[w:Creative Commons|Creative Commons]] [[ccorg:licenses/by/3.0/deed.en_US|Attribution 3.0 (CC BY 3.0)]]''.{{#if:{{{author|}}}|<br />''Автор: {{{author}}}''|}}<includeonly>[[Категория:Материалы ОВД-Инфо]]</includeonly>\n|}<noinclude>\n{{doc-inline}}\n== Быстрая вставка ==\n <nowiki>{{ОВД-Инфо|url=|title=}}</nowiki>\n\n <nowiki>{{ОВД-Инфо|url=|title=|author=}}</nowiki>\n\n[[Категория:Шаблоны:Ссылки на источники]][[Категория:ОВД-Инфо| ]][[Категория:Материалы ОВД-Инфо| ]]\n</noinclude>"
+            }
+          }
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "ru",
+      "pagelanguagehtmlcode": "ru",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-04-29T17:50:39Z",
+      "lastrevid": 17817898,
+      "length": 1105,
+      "fullurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9E%D0%92%D0%94-%D0%98%D0%BD%D1%84%D0%BE",
+      "editurl": "https://ru.wikinews.org/w/index.php?title=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9E%D0%92%D0%94-%D0%98%D0%BD%D1%84%D0%BE&action=edit",
+      "canonicalurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:%D0%9E%D0%92%D0%94-%D0%98%D0%BD%D1%84%D0%BE"
+    },
+    {
+      "pageid": 7948256,
+      "ns": 10,
+      "title": "Шаблон:Metaratings.ru",
+      "revisions": [
+        {
+          "revid": 17818556,
+          "parentid": 16866714,
+          "timestamp": "2026-04-29T18:11:52Z",
+          "slots": {
+            "main": {
+              "contentmodel": "wikitext",
+              "contentformat": "text/x-wiki",
+              "content": "{{Содержит материалы\n| источник = [[:Категория:Metaratings.ru|Metaratings.ru]]\n| лого     = [[Файл:Мetaratings logotype 2.png|200px|class=skin-invert|link=:Категория:Metaratings.ru]]\n| лицензия = cc by 4.0\n| ссылка   = {{{url|}}}\n| название = {{{title|}}}\n| автор    = {{{author|}}}\n}}{{#if:{{{nocat|}}}||{{#if:{{NAMESPACE}}||[[Категория:Материалы Metaratings.ru]]}}}}<noinclude>{{Doc}}</noinclude>"
+            }
+          }
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "ru",
+      "pagelanguagehtmlcode": "ru",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-04-29T18:11:53Z",
+      "lastrevid": 17818556,
+      "length": 495,
+      "fullurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:Metaratings.ru",
+      "editurl": "https://ru.wikinews.org/w/index.php?title=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:Metaratings.ru&action=edit",
+      "canonicalurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:Metaratings.ru"
+    },
+    {
+      "pageid": 10427736,
+      "ns": 10,
+      "title": "Шаблон:NEWSru.com",
+      "revisions": [
+        {
+          "revid": 17818668,
+          "parentid": 16746846,
+          "timestamp": "2026-04-29T18:15:23Z",
+          "slots": {
+            "main": {
+              "contentmodel": "wikitext",
+              "contentformat": "text/x-wiki",
+              "content": "{{Содержит материалы\n| источник = [[:Категория:NEWSru.com|NEWSru.com]]\n| лого     = [[Файл:NEWSru.com Logo 1380-new.png|300px|class=skin-invert|link=:Категория:NEWSru.com]]\n| лицензия = cc by 4.0\n| ссылка   = {{{url|}}}\n| название = {{{title|}}}\n| автор    = {{{author|}}}\n}}{{#if:{{{nocat|}}}||{{#if:{{NAMESPACE}}||[[Категория:Материалы NEWSru.com]]}}}}<noinclude>\n{{Doc}}\n</noinclude>"
+            }
+          }
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "ru",
+      "pagelanguagehtmlcode": "ru",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-04-29T18:15:23Z",
+      "lastrevid": 17818668,
+      "length": 482,
+      "fullurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:NEWSru.com",
+      "editurl": "https://ru.wikinews.org/w/index.php?title=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:NEWSru.com&action=edit",
+      "canonicalurl": "https://ru.wikinews.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD:NEWSru.com"
+    }
+  ]
+}

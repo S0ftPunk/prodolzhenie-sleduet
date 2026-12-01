@@ -1,0 +1,24 @@
+{
+  "version": "2.0",
+  "as_of": "2026-11-23",
+  "registered_sources": 60,
+  "by_sector": {
+    "sport": 10,
+    "politics": 10,
+    "technology": 10,
+    "entertainment": 10,
+    "media": 10,
+    "beauty": 10
+  },
+  "rights_status": {
+    "unknown": 57,
+    "permission_required": 3
+  },
+  "main_raw_articles": 0,
+  "main_clean_articles": 0,
+  "target_articles": 600,
+  "main_split_audit": "not_applicable_no_articles",
+  "technical_pilot_clean_articles": 26,
+  "expert_labels": 0,
+  "model_metrics_computed": false
+}

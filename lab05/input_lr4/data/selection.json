@@ -1,0 +1,470 @@
+[
+  {
+    "id": "N001",
+    "pageid": 49976,
+    "topic": "спорт",
+    "story_id": "G01",
+    "split": "train",
+    "source_id": "S01",
+    "author_credit": "DonSimon и другие участники Русских Викиновостей",
+    "original_url": "",
+    "original_title": "",
+    "license": "CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190"
+    ]
+  },
+  {
+    "id": "N002",
+    "pageid": 12173380,
+    "topic": "спорт",
+    "story_id": "G01",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/sport/12Jun2014/brazil.html",
+    "original_title": "Юбилейный чемпионат мира по футболу стартует в Бразилии: фавориты и «темные лошадки»",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N003",
+    "pageid": 40957,
+    "topic": "спорт",
+    "story_id": "G02",
+    "split": "validation",
+    "source_id": "S02",
+    "author_credit": "VOA News; участники Русских Викиновостей",
+    "original_url": "http://www.golos-ameriki.ru/content/olympics-game/1745366.html",
+    "original_title": "Токио примет Олимпиаду-2020",
+    "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17498626"
+    ]
+  },
+  {
+    "id": "N004",
+    "pageid": 8096756,
+    "topic": "спорт",
+    "story_id": "G02",
+    "split": "validation",
+    "source_id": "S04",
+    "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+    "original_url": "https://metaratings.ru/news/olimpiada-2020-v-tokio-mozhet-proyti-v-sokrashchennom-formate/",
+    "original_title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818556"
+    ]
+  },
+  {
+    "id": "N005",
+    "pageid": 8157231,
+    "topic": "политика",
+    "story_id": "G03",
+    "split": "train",
+    "source_id": "S02",
+    "author_credit": "VOA News; Русская служба «Голоса Америки»; участники Русских Викиновостей",
+    "original_url": "https://www.golos-ameriki.ru/a/biden-address/5651676.html",
+    "original_title": "Байден выразил уверенность в победе на выборах",
+    "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17498626"
+    ]
+  },
+  {
+    "id": "N006",
+    "pageid": 8158106,
+    "topic": "политика",
+    "story_id": "G03",
+    "split": "train",
+    "source_id": "S01",
+    "author_credit": "Участники Русских Викиновостей",
+    "original_url": "",
+    "original_title": "",
+    "license": "CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190"
+    ]
+  },
+  {
+    "id": "N007",
+    "pageid": 10760049,
+    "topic": "политика",
+    "story_id": "G04",
+    "split": "validation",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/world/19Mar2019/brexit.html",
+    "original_title": "Совет ЕС принял ряд мер на случай \"жесткого\" Brexit",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N008",
+    "pageid": 10753084,
+    "topic": "политика",
+    "story_id": "G04",
+    "split": "validation",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/world/25Mar2019/brexit.html",
+    "original_title": "Евросоюз подготовился к \"жесткому\" Brexit",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N009",
+    "pageid": 155532,
+    "topic": "технологии",
+    "story_id": "G05",
+    "split": "train",
+    "source_id": "S01",
+    "author_credit": "Участники Русских Викиновостей",
+    "original_url": "",
+    "original_title": "",
+    "license": "CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190"
+    ]
+  },
+  {
+    "id": "N010",
+    "pageid": 155772,
+    "topic": "технологии",
+    "story_id": "G05",
+    "split": "train",
+    "source_id": "S02",
+    "author_credit": "VOA News; участники Русских Викиновостей",
+    "original_url": "https://www.golos-ameriki.ru/a/telegram-messenger-blocked/4349864.html",
+    "original_title": "Роскомнадзор начал блокировку мессенджера Telegram на территории России",
+    "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17498626"
+    ]
+  },
+  {
+    "id": "N011",
+    "pageid": 11161063,
+    "topic": "технологии",
+    "story_id": "G06",
+    "split": "test",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/hitech/28Mar2018/webb2020.html",
+    "original_title": "NASA в очередной раз отложило запуск космического телескопа \"Джеймс Уэбб\"",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N012",
+    "pageid": 10642623,
+    "topic": "технологии",
+    "story_id": "G06",
+    "split": "test",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/hitech/17Jul2020/nasa_webb.html",
+    "original_title": "Запуск космического телескопа \"Джеймс Уэбб\" перенесли на октябрь 2021 года",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N013",
+    "pageid": 12103023,
+    "topic": "развлечения",
+    "story_id": "G07",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/cinema/11Sep2013/oskarstlngrd.html",
+    "original_title": "Шорт-лист российских кандидатов на «Оскар» может пополниться «Сталинградом» Бондарчука",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N014",
+    "pageid": 12105419,
+    "topic": "развлечения",
+    "story_id": "G07",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/cinema/20Sep2013/oscar.html",
+    "original_title": "«Сталинград» Бондарчука выдвинут Россией на «Оскар»",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N015",
+    "pageid": 113353,
+    "topic": "развлечения",
+    "story_id": "G08",
+    "split": "test",
+    "source_id": "S01",
+    "author_credit": "Участники Русских Викиновостей",
+    "original_url": "",
+    "original_title": "",
+    "license": "CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190"
+    ]
+  },
+  {
+    "id": "N016",
+    "pageid": 124867,
+    "topic": "развлечения",
+    "story_id": "G08",
+    "split": "test",
+    "source_id": "S05",
+    "author_credit": "PanARMENIAN.Net; участники Русских Викиновостей",
+    "original_url": "http://www.panarmenian.net/rus/news/245354/",
+    "original_title": "«Евровидение» изменило правила конкурса после недопуска Самойловой",
+    "license": "CC BY 3.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818693"
+    ]
+  },
+  {
+    "id": "N017",
+    "pageid": 10102890,
+    "topic": "медиа",
+    "story_id": "G09",
+    "split": "test",
+    "source_id": "S06",
+    "author_credit": "ОВД-Инфо; участники Русских Викиновостей",
+    "original_url": "https://ovdinfo.org/express-news/2021/05/31/izdanie-newsrucom-zakroetsya-iz-za-ekonomicheskih-prichin-vyzvannyh",
+    "original_title": "Издание Newsru.com закроется из-за «экономических причин», вызванных «политической ситуацией»",
+    "license": "CC BY 3.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17817898"
+    ]
+  },
+  {
+    "id": "N018",
+    "pageid": 10111069,
+    "topic": "медиа",
+    "story_id": "G09",
+    "split": "test",
+    "source_id": "S02",
+    "author_credit": "VOA News; Алексей Горбачев, Данила Гальперович; участники Русских Викиновостей",
+    "original_url": "https://www.golos-ameriki.ru/a/newsru-editor-in-chief-interview/5913824.html",
+    "original_title": "Главред Newsru.com: «Мне очень обидно, что мы не пережили Путина»",
+    "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17498626"
+    ]
+  },
+  {
+    "id": "N019",
+    "pageid": 11621779,
+    "topic": "медиа",
+    "story_id": "G10",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/russia/14Aug2017/todorov.html",
+    "original_title": "Главным редактором «Ленты.ру» стал 23-летний глава отдела интернета и СМИ Владимир Тодоров",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N020",
+    "pageid": 11765775,
+    "topic": "медиа",
+    "story_id": "G11",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/russia/14Sep2004/lenta.html",
+    "original_title": "Лента.ру представила новый дизайн своего сайта",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N021",
+    "pageid": 10601703,
+    "topic": "бьюти",
+    "story_id": "G12",
+    "split": "validation",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/hitech/12Jan2021/lipstick.html",
+    "original_title": "L&#39;Oreal представила устройство для создания индивидуальных оттенков помады",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N022",
+    "pageid": 13336845,
+    "topic": "бьюти",
+    "story_id": "G13",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/finance/14Oct2011/unilever.html",
+    "original_title": "Unilever покупает российского производителя косметики «Калину» за полмиллиарда долларов",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N023",
+    "pageid": 11769184,
+    "topic": "бьюти",
+    "story_id": "G13",
+    "split": "train",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/finance/01Apr2015/ruwshmttlprc.html",
+    "original_title": "В апреле в России заметно подорожают косметика и бытовая химия концерна Unilever",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  },
+  {
+    "id": "N024",
+    "pageid": 11929791,
+    "topic": "бьюти",
+    "story_id": "G14",
+    "split": "validation",
+    "source_id": "S03",
+    "author_credit": "NEWSru.com; участники Русских Викиновостей",
+    "original_url": "https://www.newsru.com/world/13May2006/parf.html",
+    "original_title": "Британские парфюмеры создали духи с ароматом знаменитого сыра",
+    "license": "CC BY 4.0",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by/2.5/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "license_evidence_urls": [
+      "https://ru.wikinews.org/w/index.php?oldid=17972190",
+      "https://ru.wikinews.org/w/index.php?oldid=17818668"
+    ]
+  }
+]

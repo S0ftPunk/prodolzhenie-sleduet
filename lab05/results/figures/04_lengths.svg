@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="840" height="460" preserveAspectRatio="xMinYMin meet" viewBox="0 0 840 460" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="840" height="460"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-460)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="840" height="460" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="436" style="font-family: EDA; font-size: 15px;fill: rgb(9%,17%,25%); stroke:none;" transform="translate(0,872) scale(1,-1)">Длина каждого рабочего текста</text>
+			<text x="18" y="415" style="font-family: EDA; font-size: 10px;fill: rgb(29%,36%,41%); stroke:none;" transform="translate(0,830) scale(1,-1)">Корпус clean: 24 статьи. Символы Unicode, включая пробелы и переводы строк.</text>
+			<path d="M 175,38 L 175,393 Z" style="stroke: rgb(86%,89%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="172.497314453125" y="21" style="font-family: EDA; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">0</text>
+			<path d="M 325,38 L 325,393 Z" style="stroke: rgb(86%,89%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="308.733642578125" y="21" style="font-family: EDA; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">3190.75</text>
+			<path d="M 475,38 L 475,393 Z" style="stroke: rgb(86%,89%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="461.236328125" y="21" style="font-family: EDA; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">6381.5</text>
+			<path d="M 625,38 L 625,393 Z" style="stroke: rgb(86%,89%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="608.733642578125" y="21" style="font-family: EDA; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">9572.25</text>
+			<path d="M 775,38 L 775,393 Z" style="stroke: rgb(86%,89%,90%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="762.486572265625" y="21" style="font-family: EDA; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,42) scale(1,-1)">12763</text>
+			<text x="140.2470703125" y="384.125" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,768) scale(1,-1)">N001</text>
+			<rect x="175" y="380.72291666666666" width="48.186163127791275" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="228.18616312779127" y="383.68125" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,767) scale(1,-1)">1025</text>
+			<text x="140.2470703125" y="369.33333333333337" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,738) scale(1,-1)">N002</text>
+			<rect x="175" y="365.93125000000003" width="600.0" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,42%,25%); fill-rule: evenodd;"/>
+			<text x="780.0" y="368.88958333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,737) scale(1,-1)">12763</text>
+			<text x="140.2470703125" y="354.5416666666667" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,709) scale(1,-1)">N003</text>
+			<rect x="175" y="351.13958333333335" width="61.53725613100369" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="241.5372561310037" y="354.09791666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,708) scale(1,-1)">1309</text>
+			<text x="140.2470703125" y="339.75" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,679) scale(1,-1)">N004</text>
+			<rect x="175" y="336.34791666666666" width="32.62555825432892" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="212.62555825432892" y="339.30625" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,678) scale(1,-1)">694</text>
+			<text x="140.2470703125" y="324.95833333333337" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,649) scale(1,-1)">N005</text>
+			<rect x="175" y="321.55625000000003" width="95.90221734701873" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="275.90221734701873" y="324.51458333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,649) scale(1,-1)">2040</text>
+			<text x="140.2470703125" y="310.1666666666667" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,620) scale(1,-1)">N006</text>
+			<rect x="175" y="306.76458333333335" width="100.88537177779517" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="280.88537177779517" y="309.72291666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,619) scale(1,-1)">2146</text>
+			<text x="140.2470703125" y="295.37500000000006" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,590) scale(1,-1)">N007</text>
+			<rect x="175" y="291.9729166666667" width="132.80576666927834" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="312.80576666927834" y="294.93125000000003" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,589) scale(1,-1)">2825</text>
+			<text x="140.2470703125" y="280.58333333333337" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,561) scale(1,-1)">N008</text>
+			<rect x="175" y="277.18125000000003" width="85.79487581289663" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="265.79487581289663" y="280.13958333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,560) scale(1,-1)">1825</text>
+			<text x="140.2470703125" y="265.7916666666667" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,531) scale(1,-1)">N009</text>
+			<rect x="175" y="262.38958333333335" width="90.11987777168378" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="270.1198777716838" y="265.34791666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,530) scale(1,-1)">1917</text>
+			<text x="140.2470703125" y="251.0" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,502) scale(1,-1)">N010</text>
+			<rect x="175" y="247.59791666666666" width="119.03157564835851" height="9.170833333333348" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="299.0315756483585" y="250.55625" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,501) scale(1,-1)">2532</text>
+			<text x="140.2470703125" y="236.20833333333334" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,472) scale(1,-1)">N011</text>
+			<rect x="175" y="232.80625" width="68.58888975946093" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="248.58888975946093" y="235.76458333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,471) scale(1,-1)">1459</text>
+			<text x="140.2470703125" y="221.41666666666666" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">N012</text>
+			<rect x="175" y="218.01458333333332" width="89.22667084541251" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="269.2266708454125" y="220.97291666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,441) scale(1,-1)">1898</text>
+			<text x="140.2470703125" y="206.625" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,413) scale(1,-1)">N013</text>
+			<rect x="175" y="203.22291666666666" width="71.0334560839928" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="251.0334560839928" y="206.18125" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,412) scale(1,-1)">1511</text>
+			<text x="140.2470703125" y="191.83333333333334" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,383) scale(1,-1)">N014</text>
+			<rect x="175" y="188.43125" width="89.7437906448327" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="269.7437906448327" y="191.38958333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,382) scale(1,-1)">1909</text>
+			<text x="140.2470703125" y="177.04166666666666" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,354) scale(1,-1)">N015</text>
+			<rect x="175" y="173.63958333333332" width="21.295933557940913" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="201.2959335579409" y="176.59791666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,353) scale(1,-1)">453</text>
+			<text x="140.2470703125" y="162.25" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,324) scale(1,-1)">N016</text>
+			<rect x="175" y="158.84791666666666" width="33.80083052573846" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="213.80083052573846" y="161.80625" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,323) scale(1,-1)">719</text>
+			<text x="140.2470703125" y="147.45833333333334" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,294) scale(1,-1)">N017</text>
+			<rect x="175" y="144.05625" width="46.21170571182324" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="226.21170571182324" y="147.01458333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,294) scale(1,-1)">983</text>
+			<text x="140.2470703125" y="132.66666666666666" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,265) scale(1,-1)">N018</text>
+			<rect x="175" y="129.26458333333332" width="451.49259578469014" height="9.17083333333332" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,42%,25%); fill-rule: evenodd;"/>
+			<text x="631.4925957846901" y="132.22291666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,264) scale(1,-1)">9604</text>
+			<text x="140.2470703125" y="117.87500000000004" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,235) scale(1,-1)">N019</text>
+			<rect x="175" y="114.4729166666667" width="60.12692940531224" height="9.170833333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="240.12692940531224" y="117.43125000000003" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,234) scale(1,-1)">1279</text>
+			<text x="140.2470703125" y="103.08333333333336" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,206) scale(1,-1)">N020</text>
+			<rect x="175" y="99.68125000000002" width="101.30846979550262" height="9.170833333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="281.3084697955026" y="102.63958333333335" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,205) scale(1,-1)">2155</text>
+			<text x="140.2470703125" y="88.29166666666667" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,176) scale(1,-1)">N021</text>
+			<rect x="175" y="84.88958333333333" width="59.89187495103033" height="9.170833333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="239.89187495103033" y="87.84791666666666" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,175) scale(1,-1)">1274</text>
+			<text x="140.2470703125" y="73.50000000000004" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,147) scale(1,-1)">N022</text>
+			<rect x="175" y="70.0979166666667" width="145.3106636370759" height="9.170833333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="325.3106636370759" y="73.05625000000003" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,146) scale(1,-1)">3091</text>
+			<text x="140.2470703125" y="58.70833333333335" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,117) scale(1,-1)">N023</text>
+			<rect x="175" y="55.30625000000002" width="71.87965211940767" height="9.170833333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="251.87965211940767" y="58.264583333333356" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,116) scale(1,-1)">1529</text>
+			<text x="140.2470703125" y="43.916666666666664" style="font-family: EDA; font-size: 10.354166666666666px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,87) scale(1,-1)">N024</text>
+			<rect x="175" y="40.514583333333334" width="40.61740969991382" height="9.170833333333334" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,41%,56%); fill-rule: evenodd;"/>
+			<text x="220.61740969991382" y="43.47291666666667" style="font-family: EDA; font-size: 9.614583333333334px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,86) scale(1,-1)">864</text>
+		</g>
+	</g>
+</svg>

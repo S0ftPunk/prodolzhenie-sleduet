@@ -1,0 +1,262 @@
+{
+  "version": "1.1-eda",
+  "analysis_date": "2026-11-29",
+  "raw": 24,
+  "clean": 24,
+  "excluded_this_lab": 0,
+  "candidates": 34,
+  "by_topic": {
+    "спорт": 4,
+    "политика": 4,
+    "технологии": 4,
+    "развлечения": 4,
+    "медиа": 4,
+    "бьюти": 4
+  },
+  "by_split": {
+    "train": 12,
+    "validation": 6,
+    "test": 6
+  },
+  "groups": 14,
+  "by_source": {
+    "Русские Викиновости": 4,
+    "NEWSru.com": 13,
+    "VOA News": 4,
+    "Metaratings.ru": 1,
+    "PanARMENIAN": 1,
+    "ОВД-Инфо": 1
+  },
+  "length": {
+    "min": 453,
+    "max": 12763,
+    "total": 57804,
+    "median": 1677.0,
+    "mean": 2408.5,
+    "q1": 1211.75,
+    "q3": 2148.25,
+    "upper_fence": 3553.0,
+    "outlier_ids": [
+      "N002",
+      "N018"
+    ],
+    "outlier_char_share": 0.38694554010103105
+  },
+  "published_min": "2004-09-14",
+  "published_max": "2021-06-02",
+  "missing_required": {
+    "id": 0,
+    "pageid": 0,
+    "revision_id": 0,
+    "title": 0,
+    "text": 0,
+    "published_at": 0,
+    "retrieved_at": 0,
+    "revision_timestamp": 0,
+    "source_id": 0,
+    "author_credit": 0,
+    "url": 0,
+    "revision_url": 0,
+    "history_url": 0,
+    "license": 0,
+    "license_urls": 0,
+    "license_evidence_urls": 0,
+    "rights_status": 0,
+    "topic": 0,
+    "story_id": 0,
+    "split": 0,
+    "language": 0,
+    "text_chars": 0,
+    "sha256": 0,
+    "raw_sha256": 0,
+    "processing_note": 0
+  },
+  "missing_optional": {
+    "original_url": 4,
+    "original_title": 4
+  },
+  "split_missing_topics": {
+    "train": [],
+    "validation": [
+      "технологии",
+      "развлечения",
+      "медиа"
+    ],
+    "test": [
+      "спорт",
+      "политика",
+      "бьюти"
+    ]
+  },
+  "cross_split_pairs": 180,
+  "max_cross_split_jaccard": 0.0,
+  "late_revision_count": 24,
+  "overlaps": [
+    {
+      "comparison": "train / validation",
+      "id": 0,
+      "id_values": "",
+      "story_id": 0,
+      "story_id_values": "",
+      "revision_url": 0,
+      "revision_url_values": "",
+      "sha256": 0,
+      "sha256_values": "",
+      "source_id": 2,
+      "source_id_values": "s02; s03",
+      "author_credit": 2,
+      "author_credit_values": "newsru.com; участники русских викиновостей; voa news; участники русских викиновостей"
+    },
+    {
+      "comparison": "train / test",
+      "id": 0,
+      "id_values": "",
+      "story_id": 0,
+      "story_id_values": "",
+      "revision_url": 0,
+      "revision_url_values": "",
+      "sha256": 0,
+      "sha256_values": "",
+      "source_id": 3,
+      "source_id_values": "s01; s02; s03",
+      "author_credit": 2,
+      "author_credit_values": "newsru.com; участники русских викиновостей; участники русских викиновостей"
+    },
+    {
+      "comparison": "validation / test",
+      "id": 0,
+      "id_values": "",
+      "story_id": 0,
+      "story_id_values": "",
+      "revision_url": 0,
+      "revision_url_values": "",
+      "sha256": 0,
+      "sha256_values": "",
+      "source_id": 2,
+      "source_id_values": "s02; s03",
+      "author_credit": 1,
+      "author_credit_values": "newsru.com; участники русских викиновостей"
+    }
+  ],
+  "checks": [
+    {
+      "code": "Q01",
+      "check": "Рабочий raw / clean / исключено",
+      "result": "24 / 24 / 0",
+      "status": "PASS",
+      "decision": "Версия корпуса сохранена; отбор кандидатов учитывать отдельно"
+    },
+    {
+      "code": "Q02",
+      "check": "Пропуски обязательных полей",
+      "result": "0",
+      "status": "PASS",
+      "decision": "Не заполнять неизвестные значения выдуманными сведениями"
+    },
+    {
+      "code": "Q03",
+      "check": "Повторы ID / pageid / версии / хеша",
+      "result": "0 / 0 / 0 / 0",
+      "status": "PASS",
+      "decision": "Сохранить все статьи; близкий сюжет не равен точному дублю"
+    },
+    {
+      "code": "Q04",
+      "check": "Расхождения длины / SHA-256",
+      "result": "0 / 0",
+      "status": "PASS",
+      "decision": "Размер и нормализованный хеш пересчитаны"
+    },
+    {
+      "code": "Q05",
+      "check": "Ошибки даты публикации / будущие даты",
+      "result": "0",
+      "status": "PASS",
+      "decision": "Проверка относительно 29.11.2026"
+    },
+    {
+      "code": "Q06",
+      "check": "Допустимые значения и логические флаги",
+      "result": "0",
+      "status": "PASS",
+      "decision": "Нет синтетических новостей или пересказов ИИ по полям реестра"
+    },
+    {
+      "code": "Q07",
+      "check": "Расхождения с HTML / raw-хешем / редакцией / TXT / CSV",
+      "result": "0 / 0 / 0 / 0 / 0",
+      "status": "PASS",
+      "decision": "Повторное извлечение из сохранённых HTML без сети"
+    },
+    {
+      "code": "Q08",
+      "check": "Ошибки реестра сюжетных групп",
+      "result": "0",
+      "status": "PASS",
+      "decision": "Разделение ЛР4 сохранено"
+    },
+    {
+      "code": "Q09",
+      "check": "Общие сюжетные группы между частями",
+      "result": "0 / 0 / 0",
+      "status": "PASS",
+      "decision": "Порядок: train/validation; train/test; validation/test"
+    },
+    {
+      "code": "Q10",
+      "check": "Общие хеши между частями",
+      "result": "0 / 0 / 0",
+      "status": "PASS",
+      "decision": "Порядок: train/validation; train/test; validation/test"
+    },
+    {
+      "code": "Q11",
+      "check": "Близкие копии между частями при Jaccard >= 0,65",
+      "result": "0",
+      "status": "PASS",
+      "decision": "Пятисловные шинглы; смысловую утечку этот тест не исключает"
+    },
+    {
+      "code": "Q12",
+      "check": "Число отсутствующих тем train / validation / test",
+      "result": "0 / 3 / 3",
+      "status": "REVIEW",
+      "decision": "Добавить независимые истории недостающих тем; не дробить существующие группы"
+    },
+    {
+      "code": "Q13",
+      "check": "Выбросы длины по правилу 1,5 IQR",
+      "result": "N002, N018",
+      "status": "REVIEW",
+      "decision": "Сохранить тексты; при поиске проверить нормализацию длины и разбиение на фрагменты"
+    },
+    {
+      "code": "Q14",
+      "check": "Общие издатели между частями",
+      "result": "2 / 3 / 2",
+      "status": "REVIEW",
+      "decision": "Split разделяет сюжеты, но не издателей"
+    },
+    {
+      "code": "Q15",
+      "check": "Общие нормализованные строки авторства",
+      "result": "2 / 2 / 1",
+      "status": "REVIEW",
+      "decision": "Авторская независимость не обеспечена; строка авторства не является ID человека"
+    },
+    {
+      "code": "Q16",
+      "check": "Редакция позднее дня публикации",
+      "result": "24",
+      "status": "REVIEW",
+      "decision": "Не использовать эти редакции для доказательства прогноза на дату события"
+    },
+    {
+      "code": "Q17",
+      "check": "Пустые необязательные original_url / original_title",
+      "result": "4 / 4",
+      "status": "REVIEW",
+      "decision": "У авторских материалов Викиновостей это допустимо; не удалять"
+    }
+  ]
+}

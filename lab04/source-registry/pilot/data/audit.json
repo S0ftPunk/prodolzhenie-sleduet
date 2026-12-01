@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "as_of": "2026-11-23",
+  "search_hits": 50,
+  "raw_records": 32,
+  "clean_records": 26,
+  "excluded": {
+    "rights_unknown": 6
+  },
+  "by_group": {
+    "G01": 4,
+    "G02": 8,
+    "G03": 5,
+    "G05": 4,
+    "G06": 2,
+    "G07": 3
+  },
+  "by_split": {
+    "train": 17,
+    "validation": 4,
+    "test": 5
+  },
+  "by_source": {
+    "S02": 24,
+    "S01": 2
+  },
+  "by_year": {
+    "2010": 1,
+    "2011": 1,
+    "2012": 3,
+    "2013": 2,
+    "2014": 3,
+    "2015": 1,
+    "2016": 2,
+    "2018": 4,
+    "2019": 3,
+    "2020": 5,
+    "2021": 1
+  },
+  "date_min": "2010-07-11",
+  "date_max": "2021-04-07",
+  "text_chars_min": 901,
+  "text_chars_max": 4733,
+  "missing_date": 0,
+  "missing_text": 0,
+  "synthetic_count": 0,
+  "checks": [
+    {
+      "pair": "train/validation",
+      "id_overlap": 0,
+      "group_overlap": 0,
+      "hash_overlap": 0
+    },
+    {
+      "pair": "train/test",
+      "id_overlap": 0,
+      "group_overlap": 0,
+      "hash_overlap": 0
+    },
+    {
+      "pair": "validation/test",
+      "id_overlap": 0,
+      "group_overlap": 0,
+      "hash_overlap": 0
+    }
+  ],
+  "near_duplicate_threshold": 0.65,
+  "cross_group_near_duplicates": [],
+  "max_cross_split_jaccard": 0.001567,
+  "expert_labels_count": 0,
+  "metrics_computed": false
+}
