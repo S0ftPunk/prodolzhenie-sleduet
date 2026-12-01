@@ -4,16 +4,16 @@
     "title": "Токио примет Олимпиаду 2020",
     "topic": "спорт",
     "candidate_count": 5,
-    "story_match_count": 1,
+    "story_match_count": 0,
     "known_query_term_count": 59,
     "metrics": {
       "ndcg_at_5": 0.38685280723454163,
-      "precision_at_5": 0.2,
+      "precision_at_5": null,
       "ndcg_at_3": 0.0,
-      "recall_at_3": 0.0
+      "recall_at_3": null
     },
     "reference_grades": {
-      "N004": 2,
+      "N004": 1,
       "N007": 0,
       "N008": 0,
       "N021": 0,
@@ -88,7 +88,7 @@
           "и"
         ],
         "rank": 5,
-        "grade": 2
+        "grade": 1
       }
     ]
   },
@@ -97,16 +97,16 @@
     "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
     "topic": "спорт",
     "candidate_count": 5,
-    "story_match_count": 1,
+    "story_match_count": 0,
     "known_query_term_count": 40,
     "metrics": {
       "ndcg_at_5": 0.38685280723454163,
-      "precision_at_5": 0.2,
+      "precision_at_5": null,
       "ndcg_at_3": 0.0,
-      "recall_at_3": 0.0
+      "recall_at_3": null
     },
     "reference_grades": {
-      "N003": 2,
+      "N003": 1,
       "N007": 0,
       "N008": 0,
       "N021": 0,
@@ -181,7 +181,7 @@
           "и"
         ],
         "rank": 5,
-        "grade": 2
+        "grade": 1
       }
     ]
   },
@@ -379,9 +379,9 @@
     "story_match_count": 0,
     "known_query_term_count": 42,
     "metrics": {
-      "ndcg_at_5": null,
+      "ndcg_at_5": 0.43067655807339306,
       "precision_at_5": null,
-      "ndcg_at_3": null,
+      "ndcg_at_3": 0.0,
       "recall_at_3": null
     },
     "reference_grades": {
@@ -389,7 +389,7 @@
       "N004": 0,
       "N007": 0,
       "N008": 0,
-      "N024": 0
+      "N024": 1
     },
     "results": [
       {
@@ -446,7 +446,7 @@
           "с"
         ],
         "rank": 4,
-        "grade": 0
+        "grade": 1
       },
       {
         "id": "N004",
@@ -472,9 +472,9 @@
     "story_match_count": 0,
     "known_query_term_count": 30,
     "metrics": {
-      "ndcg_at_5": null,
+      "ndcg_at_5": 0.43067655807339306,
       "precision_at_5": null,
-      "ndcg_at_3": null,
+      "ndcg_at_3": 0.0,
       "recall_at_3": null
     },
     "reference_grades": {
@@ -482,7 +482,7 @@
       "N004": 0,
       "N007": 0,
       "N008": 0,
-      "N021": 0
+      "N021": 1
     },
     "results": [
       {
@@ -539,7 +539,7 @@
           "с"
         ],
         "rank": 4,
-        "grade": 0
+        "grade": 1
       },
       {
         "id": "N004",

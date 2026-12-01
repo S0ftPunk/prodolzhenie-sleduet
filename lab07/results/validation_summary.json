@@ -1,40 +1,40 @@
 {
-  "reference_status": "preliminary_ai",
+  "reference_status": "manual_review_single_annotator",
   "reference_pair_counts": {
-    "0": 13,
-    "1": 0,
-    "2": 2
+    "0": 12,
+    "1": 2,
+    "2": 1
   },
   "all": {
     "queries": 6,
     "evaluated_per_metric": {
-      "ndcg_at_5": 4,
-      "precision_at_5": 4,
-      "ndcg_at_3": 4,
-      "recall_at_3": 4
+      "ndcg_at_5": 6,
+      "precision_at_5": 2,
+      "ndcg_at_3": 6,
+      "recall_at_3": 2
     },
     "mean": {
-      "ndcg_at_5": 0.6934264036172708,
+      "ndcg_at_5": 0.6058431217693115,
       "precision_at_5": 0.2,
-      "ndcg_at_3": 0.5,
-      "recall_at_3": 0.5
+      "ndcg_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
     },
-    "no_same_story_queries": 2,
-    "no_same_story_with_results": 2
+    "no_same_story_queries": 4,
+    "no_same_story_with_results": 4
   },
   "by_topic": {
     "бьюти": {
       "queries": 2,
       "evaluated_per_metric": {
-        "ndcg_at_5": 0,
+        "ndcg_at_5": 2,
         "precision_at_5": 0,
-        "ndcg_at_3": 0,
+        "ndcg_at_3": 2,
         "recall_at_3": 0
       },
       "mean": {
-        "ndcg_at_5": null,
+        "ndcg_at_5": 0.43067655807339306,
         "precision_at_5": null,
-        "ndcg_at_3": null,
+        "ndcg_at_3": 0.0,
         "recall_at_3": null
       },
       "no_same_story_queries": 2,
@@ -61,30 +61,30 @@
       "queries": 2,
       "evaluated_per_metric": {
         "ndcg_at_5": 2,
-        "precision_at_5": 2,
+        "precision_at_5": 0,
         "ndcg_at_3": 2,
-        "recall_at_3": 2
+        "recall_at_3": 0
       },
       "mean": {
         "ndcg_at_5": 0.38685280723454163,
-        "precision_at_5": 0.2,
+        "precision_at_5": null,
         "ndcg_at_3": 0.0,
-        "recall_at_3": 0.0
+        "recall_at_3": null
       },
-      "no_same_story_queries": 0,
-      "no_same_story_with_results": 0
+      "no_same_story_queries": 2,
+      "no_same_story_with_results": 2
     }
   },
   "equal_weight_topic_mean": {
-    "ndcg_at_5": 0.6934264036172708,
+    "ndcg_at_5": 0.6058431217693115,
     "precision_at_5": 0.2,
-    "ndcg_at_3": 0.5,
-    "recall_at_3": 0.5
+    "ndcg_at_3": 0.3333333333333333,
+    "recall_at_3": 1.0
   },
   "equal_weight_topic_count": {
-    "ndcg_at_5": 2,
-    "precision_at_5": 2,
-    "ndcg_at_3": 2,
-    "recall_at_3": 2
+    "ndcg_at_5": 3,
+    "precision_at_5": 1,
+    "ndcg_at_3": 3,
+    "recall_at_3": 1
   }
 }

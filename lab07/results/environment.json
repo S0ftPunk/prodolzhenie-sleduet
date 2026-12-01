@@ -37,7 +37,7 @@
     "input_lr6/data_card.json": "f7dd9071584862c4e0d78e8ce0d6610fd96003a7eae6c5ce172b422454c827bc",
     "input_lr6/lr6_pipeline.py": "13bfb2145cb5e92135cefc9ba9588ea86bf76953b011576166c090f5b4bdfe1e",
     "input_lr6/annotation_guideline.md": "220cc5739c09b7d8c746f84527d5bacfd605bd9a0435bfd5dcd59b30a264cf79",
-    "relevance_validation.json": "14865440990919fefa4e955d170d59a78d2b48d7d33fe128a632cb0eadd393f8",
+    "relevance_validation.json": "4171225bbfbe083503151444114c8ad8f00e6c3aeeb77e11448431aabe9e93fe",
     "baseline.py": "a0bd05eb75c580461f90447ea5ceaf8bd7ce47a7d1881e2143ae3aa244af0b99"
   }
 }
