@@ -1,0 +1,471 @@
+{
+  "python": "3.12.14",
+  "system": "Windows",
+  "machine": "AMD64",
+  "vectors_bytes": 67277,
+  "sha256_script": "9318d09b357349741c70ad1ec8cfbd79279a05402787487a7168a75550c0c241",
+  "checks": {
+    "invalid_id": true,
+    "unknown_id": true,
+    "blocked_query": true,
+    "blocked_card_both_modes": true,
+    "missing_credit": true,
+    "missing_index": true,
+    "checksum_mismatch": true,
+    "both_down": true,
+    "empty": true
+  },
+  "modes": {
+    "tfidf": {
+      "means": {
+        "ndcg_at_5": 0.6058431217693115,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0
+      },
+      "first_useful": 2,
+      "context_top3": 0,
+      "irrelevant": 24,
+      "returned": 30,
+      "queries": [
+        {
+          "query_id": "N003",
+          "ids": [
+            "N007",
+            "N021",
+            "N008",
+            "N024",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.38685280723454163,
+            "ndcg_at_3": 0.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N004",
+          "ids": [
+            "N008",
+            "N007",
+            "N024",
+            "N021",
+            "N003"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.38685280723454163,
+            "ndcg_at_3": 0.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N007",
+          "ids": [
+            "N008",
+            "N021",
+            "N003",
+            "N004",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_3": 1.0
+          }
+        },
+        {
+          "query_id": "N008",
+          "ids": [
+            "N007",
+            "N021",
+            "N004",
+            "N003",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_3": 1.0
+          }
+        },
+        {
+          "query_id": "N021",
+          "ids": [
+            "N007",
+            "N008",
+            "N003",
+            "N024",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.43067655807339306,
+            "ndcg_at_3": 0.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N024",
+          "ids": [
+            "N007",
+            "N003",
+            "N008",
+            "N021",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.43067655807339306,
+            "ndcg_at_3": 0.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        }
+      ],
+      "timing_ms": {
+        "n": 1200,
+        "median": 0.0373,
+        "p95": 0.0624
+      }
+    },
+    "minilm": {
+      "means": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0
+      },
+      "first_useful": 6,
+      "context_top3": 4,
+      "irrelevant": 14,
+      "returned": 20,
+      "queries": [
+        {
+          "query_id": "N003",
+          "ids": [
+            "N004",
+            "N007",
+            "N008"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N004",
+          "ids": [
+            "N003",
+            "N008",
+            "N007"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N007",
+          "ids": [
+            "N008",
+            "N003",
+            "N004",
+            "N024",
+            "N021"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_3": 1.0
+          }
+        },
+        {
+          "query_id": "N008",
+          "ids": [
+            "N007",
+            "N003",
+            "N004",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_3": 1.0
+          }
+        },
+        {
+          "query_id": "N021",
+          "ids": [
+            "N024",
+            "N007"
+          ],
+          "grades": [
+            1,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N024",
+          "ids": [
+            "N021",
+            "N007",
+            "N008"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        }
+      ],
+      "timing_ms": {
+        "n": 1200,
+        "median": 0.1818,
+        "p95": 0.3366
+      }
+    },
+    "hybrid": {
+      "means": {
+        "ndcg_at_5": 0.7321315434523954,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 0.7321315434523954,
+        "recall_at_3": 1.0
+      },
+      "first_useful": 2,
+      "context_top3": 4,
+      "irrelevant": 24,
+      "returned": 30,
+      "queries": [
+        {
+          "query_id": "N003",
+          "ids": [
+            "N007",
+            "N004",
+            "N008",
+            "N021",
+            "N024"
+          ],
+          "grades": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.6309297535714575,
+            "ndcg_at_3": 0.6309297535714575,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N004",
+          "ids": [
+            "N008",
+            "N007",
+            "N003",
+            "N024",
+            "N021"
+          ],
+          "grades": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.5,
+            "ndcg_at_3": 0.5,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N007",
+          "ids": [
+            "N008",
+            "N003",
+            "N021",
+            "N004",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_3": 1.0
+          }
+        },
+        {
+          "query_id": "N008",
+          "ids": [
+            "N007",
+            "N003",
+            "N004",
+            "N024",
+            "N021"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 1.0,
+            "ndcg_at_3": 1.0,
+            "precision_at_5": 0.2,
+            "recall_at_3": 1.0
+          }
+        },
+        {
+          "query_id": "N021",
+          "ids": [
+            "N007",
+            "N024",
+            "N008",
+            "N003",
+            "N004"
+          ],
+          "grades": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.6309297535714575,
+            "ndcg_at_3": 0.6309297535714575,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        },
+        {
+          "query_id": "N024",
+          "ids": [
+            "N007",
+            "N021",
+            "N008",
+            "N003",
+            "N004"
+          ],
+          "grades": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "metrics": {
+            "ndcg_at_5": 0.6309297535714575,
+            "ndcg_at_3": 0.6309297535714575,
+            "precision_at_5": null,
+            "recall_at_3": null
+          }
+        }
+      ],
+      "timing_ms": {
+        "n": 1200,
+        "median": 0.2087,
+        "p95": 0.3661
+      }
+    }
+  }
+}
