@@ -1,0 +1,157 @@
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+01 / 11   Готовность архива
+GET /health
+
+
+HTTP 200   /   ready
+Каталог: 6 статей   •   Словарь: 1.0
+MiniLM: True   •   TF-IDF: True
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+02 / 11   Поиск продолжения новости о Токио
+POST /search
+{"article_id": "N003", "later_only": true}
+
+
+HTTP 200   /   ok
+Токио примет Олимпиаду 2020
+minilm   •   После фильтра: 3 из 3
+В выдаче: N004, N007, N008
+N004   •   2020-06-04   •   место до фильтра: 1
+Олимпиада-2020 в Токио может пройти в сокращенном формате
+Олимпиада в Токио
+https://ru.wikinews.org/w/index.php?oldid=17240126
+allowed_with_attribution
+В отборе: пока пусто
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+03 / 11   Сохранение материала об Играх
+POST /feedback
+{"article_id": "N003", "candidate_id": "N004", "actor": "editor_demo", "action": "select"}
+
+
+HTTP 201   /   recorded
+Событие № 1  /  minilm  /  select
+N003 → N004   •   selected=True
+model_updated=False   catalog_updated=False
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+04 / 11   Проверка отбора после перезапуска
+POST /search
+{"article_id": "N003", "later_only": true}
+
+
+HTTP 200   /   ok
+Токио примет Олимпиаду 2020
+minilm   •   После фильтра: 3 из 3
+В выдаче: N004, N007, N008
+N004   •   2020-06-04   •   место до фильтра: 1
+Олимпиада-2020 в Токио может пройти в сокращенном формате
+Олимпиада в Токио
+https://ru.wikinews.org/w/index.php?oldid=17240126
+allowed_with_attribution
+В отборе: N004
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+05 / 11   Пустой идентификатор
+POST /search
+{"article_id": ""}
+
+
+HTTP 400   /   error
+empty_article_id
+Выберите исходную статью.
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+06 / 11   Поздних публикаций нет
+POST /search
+{"article_id": "N021", "later_only": true}
+
+
+HTTP 200   /   no_matches
+L'Oreal представила устройство для создания индивидуальных оттенков помады
+minilm   •   После фильтра: 0 из 2
+В выдаче: нет совпадений
+Снимите фильтр по дате и повторите поиск.
+В отборе: пока пусто
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+07 / 11   Повтор без фильтра по дате
+POST /search
+{"article_id": "N021", "later_only": false}
+
+
+HTTP 200   /   ok
+L'Oreal представила устройство для создания индивидуальных оттенков помады
+minilm   •   После фильтра: 2 из 2
+В выдаче: N024, N007
+В отборе: пока пусто
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+08 / 11   MiniLM отключена, новая база
+POST /search
+{"article_id": "N003", "later_only": true}
+
+
+HTTP 200   /   fallback
+Токио примет Олимпиаду 2020
+tfidf   •   После фильтра: 4 из 5
+В выдаче: N007, N021, N008, N004
+N004   •   2020-06-04   •   место до фильтра: 5
+Олимпиада-2020 в Токио может пройти в сокращенном формате
+Олимпиада в Токио
+https://ru.wikinews.org/w/index.php?oldid=17240126
+allowed_with_attribution
+В отборе: пока пусто
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+09 / 11   Выбор в режиме TF-IDF
+POST /feedback
+{"article_id": "N003", "candidate_id": "N004", "actor": "editor_demo", "action": "select"}
+
+
+HTTP 201   /   recorded
+Событие № 1  /  tfidf  /  select
+N003 → N004   •   selected=True
+model_updated=False   catalog_updated=False
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+10 / 11   Проверка резервного отбора
+POST /search
+{"article_id": "N003", "later_only": true}
+
+
+HTTP 200   /   fallback
+Токио примет Олимпиаду 2020
+tfidf   •   После фильтра: 4 из 5
+В выдаче: N007, N021, N008, N004
+N004   •   2020-06-04   •   место до фильтра: 5
+Олимпиада-2020 в Токио может пройти в сокращенном формате
+Олимпиада в Токио
+https://ru.wikinews.org/w/index.php?oldid=17240126
+allowed_with_attribution
+В отборе: N004
+
+ПРОДОЛЖЕНИЕ СЛЕДУЕТ   /   ALPHA 13
+
+11 / 11   Оба индекса отключены
+POST /search
+{"article_id": "N003", "later_only": true}
+
+
+HTTP 503   /   error
+indexes_unavailable
+Оба индекса недоступны. Требуется ручная проверка архива.
+
+
+Сценарий проверен. Данные и векторы не изменились.

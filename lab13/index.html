@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Продолжение следует · Архив редактора</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e31;--green:#00675d;--line:#c8d3cd;--fog:#e1eee7}
+body{margin:0;color:var(--ink);background:#faf9f4;font:16px/1.45 Arial,sans-serif}
+main{width:min(1060px,93%);margin:22px auto 34px}
+header,footer,.row,.top,.tools,form{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-top:5px solid var(--ink);padding:13px 0}
+small,summary,.meta,footer{font-size:14px;color:#425c5c}
+small{text-transform:uppercase;letter-spacing:1.6px;font-size:12px;font-weight:bold}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,5.4vw,60px);letter-spacing:-.04em}
+h2{font-size:28px}h3{font-size:23px;margin:9px 0}
+p{margin:6px 0}
+a{color:var(--green);text-underline-offset:3px}
+nav a{font-size:14px;margin-right:12px}
+form{margin-top:22px;align-items:end;background:#183c3c;padding:18px 22px 22px;color:white;border-radius:6px}
+label strong{display:block;font-size:14px;margin-bottom:6px}
+label:first-child{flex:1;min-width:min(100%,290px)}
+select,button{padding:10px 14px;min-height:44px;font:inherit;border:1px solid var(--green);border-radius:4px;background:white;color:var(--ink);cursor:pointer}
+select{width:100%;text-overflow:ellipsis}
+button{color:white;background:var(--green);font-weight:bold;font-size:15px}
+button:hover{background:#154c46}
+button:disabled,select:disabled{opacity:.64;cursor:default}
+form button{background:#fad484;color:#21312b;border:0}
+form button:hover{background:#ffdf9c}
+input{width:18px;height:18px;accent-color:#e4ac53}
+.check{min-height:44px;display:flex;align-items:center;gap:6px;font-size:15px}
+#source{padding:10px 0 0}
+#summary{padding:14px 0 8px}
+#shortlist{color:var(--green);font-weight:bold}
+#notice:not(:empty),#warn:not(:empty){background:var(--fog);padding:10px 14px;border-left:4px solid var(--green);margin:12px 0}
+#notice.error:not(:empty),#warn:not(:empty){background:#fff0d6;border-color:#bb5d26;color:#763517}
+article{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 170px;align-items:center;gap:20px;padding:17px 0}
+.tag{color:var(--green);background:var(--fog);font-size:13px;font-weight:bold;display:inline-block;border-radius:3px;padding:3px 7px}
+.tools{flex-direction:column;align-items:stretch;text-align:center;gap:6px}
+.ghost{color:var(--green);background:transparent}
+.ghost:hover{background:var(--fog)}
+summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+details{margin-top:5px;font-size:14px}
+footer{border-top:2px solid var(--ink);padding:13px 0}
+@media(max-width:720px){article{grid-template-columns:1fr;gap:10px}.tools{flex-direction:row;align-items:center}form>*{width:100%}.check{min-height:auto}h3{font-size:21px}}
+</style></head>
+<body><main>
+<header><small>Редакторский архив &nbsp; / &nbsp; Alpha 13</small>
+<nav><a href="/desk">Разбор связей</a><a href="/?view=review">Очередь проверки</a></nav></header>
+<h1>Продолжение следует</h1>
+<p>Найдите публикации по теме, сверьте источники и сохраните материалы для сюжета.</p>
+<form id="search">
+<label><strong>Исходная публикация</strong><select id="article" disabled><option value="">Выберите статью</option></select></label>
+<label class="check"><input id="later" type="checkbox" checked>Только более поздние</label>
+<button id="go" disabled>Найти материалы</button>
+</form>
+<div id="source" class="meta"></div>
+<div id="warn"></div><div id="notice" role="status" aria-live="polite"></div>
+<div id="summary" class="row"><h2 id="heading">Поиск по архиву</h2><span id="shortlist"></span></div>
+<div id="list"></div>
+<footer><span>Сходство текстов не подтверждает связь событий. Решение принимает редактор.</span><a href="/health">Статус API</a></footer>
+<script src="/alpha.js"></script></main></body></html>

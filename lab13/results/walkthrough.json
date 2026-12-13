@@ -1,0 +1,825 @@
+{
+  "duration_seconds": 55.3141,
+  "pause_seconds": 5.0,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Готовность архива",
+      "method": "GET",
+      "path": "/health",
+      "body": null,
+      "http": 200,
+      "ms": 1.43,
+      "response": {
+        "status": "ready",
+        "minilm": true,
+        "tfidf": true,
+        "articles": 6,
+        "rules_version": "1.0",
+        "data_version": "1.2-annotation-draft"
+      }
+    },
+    {
+      "step": 2,
+      "title": "Поиск продолжения новости о Токио",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N003",
+        "later_only": true
+      },
+      "http": 200,
+      "ms": 27.639,
+      "response": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.6243286276,
+            "rank": 1,
+            "knowledge": {
+              "topics": [
+                "Олимпиада в Токио"
+              ],
+              "evidence": "shared_topic",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2585305295,
+            "rank": 2,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2476783938,
+            "rank": 3,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true,
+        "source": {
+          "id": "N003",
+          "title": "Токио примет Олимпиаду 2020",
+          "published_at": "2013-09-08",
+          "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17923294",
+          "author_credit": "VOA News; участники Русских Викиновостей",
+          "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/2.5/"
+          ],
+          "rights_status": "allowed_with_attribution",
+          "history_url": "https://ru.wikinews.org/w/index.php?curid=40957&action=history",
+          "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев."
+        },
+        "rules_version": "1.0",
+        "shortlist": [],
+        "later_only": true,
+        "before_filter": 3,
+        "fallback": false
+      }
+    },
+    {
+      "step": 3,
+      "title": "Сохранение материала об Играх",
+      "method": "POST",
+      "path": "/feedback",
+      "body": {
+        "article_id": "N003",
+        "candidate_id": "N004",
+        "actor": "editor_demo",
+        "action": "select"
+      },
+      "http": 201,
+      "ms": 28.428,
+      "response": {
+        "id": 1,
+        "created_at": "2026-12-13T12:39:06+00:00",
+        "article_id": "N003",
+        "candidate_id": "N004",
+        "action": "select",
+        "actor": "editor_demo",
+        "proposed_relation": null,
+        "reason": null,
+        "status": "recorded",
+        "review_of": null,
+        "mode": "minilm",
+        "data_version": "1.2-annotation-draft",
+        "rules_version": "1.0",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "model_updated": false,
+        "catalog_updated": false,
+        "selected": true
+      }
+    },
+    {
+      "step": 4,
+      "title": "Проверка отбора после перезапуска",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N003",
+        "later_only": true
+      },
+      "http": 200,
+      "ms": 3.03,
+      "response": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.6243286276,
+            "rank": 1,
+            "knowledge": {
+              "topics": [
+                "Олимпиада в Токио"
+              ],
+              "evidence": "shared_topic",
+              "chronology": "later"
+            },
+            "decision": {
+              "id": 1,
+              "created_at": "2026-12-13T12:39:06+00:00",
+              "article_id": "N003",
+              "candidate_id": "N004",
+              "action": "select",
+              "actor": "editor_demo",
+              "proposed_relation": null,
+              "reason": null,
+              "status": "recorded",
+              "review_of": null,
+              "mode": "minilm",
+              "data_version": "1.2-annotation-draft",
+              "rules_version": "1.0",
+              "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+            },
+            "selected": true
+          },
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2585305295,
+            "rank": 2,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2476783938,
+            "rank": 3,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true,
+        "source": {
+          "id": "N003",
+          "title": "Токио примет Олимпиаду 2020",
+          "published_at": "2013-09-08",
+          "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17923294",
+          "author_credit": "VOA News; участники Русских Викиновостей",
+          "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/2.5/"
+          ],
+          "rights_status": "allowed_with_attribution",
+          "history_url": "https://ru.wikinews.org/w/index.php?curid=40957&action=history",
+          "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев."
+        },
+        "rules_version": "1.0",
+        "shortlist": [
+          "N004"
+        ],
+        "later_only": true,
+        "before_filter": 3,
+        "fallback": false
+      }
+    },
+    {
+      "step": 5,
+      "title": "Пустой идентификатор",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": ""
+      },
+      "http": 400,
+      "ms": 2.006,
+      "response": {
+        "status": "error",
+        "error": "empty_article_id",
+        "model_updated": false
+      }
+    },
+    {
+      "step": 6,
+      "title": "Поздних публикаций нет",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N021",
+        "later_only": true
+      },
+      "http": 200,
+      "ms": 2.491,
+      "response": {
+        "status": "no_matches",
+        "mode": "minilm",
+        "items": [],
+        "article_id": "N021",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true,
+        "source": {
+          "id": "N021",
+          "title": "L'Oreal представила устройство для создания индивидуальных оттенков помады",
+          "published_at": "2021-01-12",
+          "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17111102",
+          "author_credit": "NEWSru.com; участники Русских Викиновостей",
+          "license": "CC BY 4.0",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/2.5/",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "rights_status": "allowed_with_attribution",
+          "history_url": "https://ru.wikinews.org/w/index.php?curid=10601703&action=history",
+          "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев."
+        },
+        "rules_version": "1.0",
+        "shortlist": [],
+        "later_only": true,
+        "before_filter": 2,
+        "fallback": false
+      }
+    },
+    {
+      "step": 7,
+      "title": "Повтор без фильтра по дате",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N021",
+        "later_only": false
+      },
+      "http": 200,
+      "ms": 3.534,
+      "response": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N024",
+            "title": "Британские парфюмеры создали духи с ароматом знаменитого сыра",
+            "published_at": "2006-05-13",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17735762",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=11929791&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.3415382194,
+            "rank": 1,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "earlier"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0137903617,
+            "rank": 2,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "earlier"
+            },
+            "decision": null,
+            "selected": false
+          }
+        ],
+        "article_id": "N021",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true,
+        "source": {
+          "id": "N021",
+          "title": "L'Oreal представила устройство для создания индивидуальных оттенков помады",
+          "published_at": "2021-01-12",
+          "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17111102",
+          "author_credit": "NEWSru.com; участники Русских Викиновостей",
+          "license": "CC BY 4.0",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/2.5/",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "rights_status": "allowed_with_attribution",
+          "history_url": "https://ru.wikinews.org/w/index.php?curid=10601703&action=history",
+          "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев."
+        },
+        "rules_version": "1.0",
+        "shortlist": [],
+        "later_only": false,
+        "before_filter": 2,
+        "fallback": false
+      }
+    },
+    {
+      "step": 8,
+      "title": "MiniLM отключена, новая база",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N003",
+        "later_only": true
+      },
+      "http": 200,
+      "ms": 3.883,
+      "response": {
+        "status": "fallback",
+        "mode": "tfidf",
+        "items": [
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2065698512,
+            "rank": 1,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N021",
+            "title": "L'Oreal представила устройство для создания индивидуальных оттенков помады",
+            "published_at": "2021-01-12",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17111102",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10601703&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1584628281,
+            "rank": 2,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1525147519,
+            "rank": 3,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0847871701,
+            "rank": 5,
+            "knowledge": {
+              "topics": [
+                "Олимпиада в Токио"
+              ],
+              "evidence": "shared_topic",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "tf-idf-cosine",
+        "model_version": "tfidf-lr7-1.0",
+        "human_decision_required": true,
+        "source": {
+          "id": "N003",
+          "title": "Токио примет Олимпиаду 2020",
+          "published_at": "2013-09-08",
+          "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17923294",
+          "author_credit": "VOA News; участники Русских Викиновостей",
+          "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/2.5/"
+          ],
+          "rights_status": "allowed_with_attribution",
+          "history_url": "https://ru.wikinews.org/w/index.php?curid=40957&action=history",
+          "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев."
+        },
+        "rules_version": "1.0",
+        "shortlist": [],
+        "later_only": true,
+        "before_filter": 5,
+        "fallback": true
+      }
+    },
+    {
+      "step": 9,
+      "title": "Выбор в режиме TF-IDF",
+      "method": "POST",
+      "path": "/feedback",
+      "body": {
+        "article_id": "N003",
+        "candidate_id": "N004",
+        "actor": "editor_demo",
+        "action": "select"
+      },
+      "http": 201,
+      "ms": 16.008,
+      "response": {
+        "id": 1,
+        "created_at": "2026-12-13T12:39:36+00:00",
+        "article_id": "N003",
+        "candidate_id": "N004",
+        "action": "select",
+        "actor": "editor_demo",
+        "proposed_relation": null,
+        "reason": null,
+        "status": "recorded",
+        "review_of": null,
+        "mode": "tfidf",
+        "data_version": "1.2-annotation-draft",
+        "rules_version": "1.0",
+        "model_version": "tfidf-lr7-1.0",
+        "model_updated": false,
+        "catalog_updated": false,
+        "selected": true
+      }
+    },
+    {
+      "step": 10,
+      "title": "Проверка резервного отбора",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N003",
+        "later_only": true
+      },
+      "http": 200,
+      "ms": 4.335,
+      "response": {
+        "status": "fallback",
+        "mode": "tfidf",
+        "items": [
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2065698512,
+            "rank": 1,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N021",
+            "title": "L'Oreal представила устройство для создания индивидуальных оттенков помады",
+            "published_at": "2021-01-12",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17111102",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10601703&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1584628281,
+            "rank": 2,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1525147519,
+            "rank": 3,
+            "knowledge": {
+              "topics": [],
+              "evidence": "unverified",
+              "chronology": "later"
+            },
+            "decision": null,
+            "selected": false
+          },
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0847871701,
+            "rank": 5,
+            "knowledge": {
+              "topics": [
+                "Олимпиада в Токио"
+              ],
+              "evidence": "shared_topic",
+              "chronology": "later"
+            },
+            "decision": {
+              "id": 1,
+              "created_at": "2026-12-13T12:39:36+00:00",
+              "article_id": "N003",
+              "candidate_id": "N004",
+              "action": "select",
+              "actor": "editor_demo",
+              "proposed_relation": null,
+              "reason": null,
+              "status": "recorded",
+              "review_of": null,
+              "mode": "tfidf",
+              "data_version": "1.2-annotation-draft",
+              "rules_version": "1.0",
+              "model_version": "tfidf-lr7-1.0"
+            },
+            "selected": true
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "tf-idf-cosine",
+        "model_version": "tfidf-lr7-1.0",
+        "human_decision_required": true,
+        "source": {
+          "id": "N003",
+          "title": "Токио примет Олимпиаду 2020",
+          "published_at": "2013-09-08",
+          "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17923294",
+          "author_credit": "VOA News; участники Русских Викиновостей",
+          "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/2.5/"
+          ],
+          "rights_status": "allowed_with_attribution",
+          "history_url": "https://ru.wikinews.org/w/index.php?curid=40957&action=history",
+          "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев."
+        },
+        "rules_version": "1.0",
+        "shortlist": [
+          "N004"
+        ],
+        "later_only": true,
+        "before_filter": 5,
+        "fallback": true
+      }
+    },
+    {
+      "step": 11,
+      "title": "Оба индекса отключены",
+      "method": "POST",
+      "path": "/search",
+      "body": {
+        "article_id": "N003",
+        "later_only": true
+      },
+      "http": 503,
+      "ms": 1.849,
+      "response": {
+        "status": "error",
+        "error": "indexes_unavailable",
+        "model_updated": false
+      }
+    }
+  ],
+  "before": {
+    "lab07/input_lr6/clean.json": "ef62e468e2be5fb7ca6058c4dee65b56f66ee7d105a2e70f39153c7a8508ef1a",
+    "lab07/relevance_validation.json": "4171225bbfbe083503151444114c8ad8f00e6c3aeeb77e11448431aabe9e93fe",
+    "lab09/results/embeddings.json": "1898127b096334435cde8e2990e94bbe82885e0bf80353d790876f49948b0366",
+    "lab12/rules.json": "ca522d506b897dea466d17a8e3a6e9d3e1f8e4ad371ec8ef0d4ff81c71377c38"
+  },
+  "after": {
+    "lab07/input_lr6/clean.json": "ef62e468e2be5fb7ca6058c4dee65b56f66ee7d105a2e70f39153c7a8508ef1a",
+    "lab07/relevance_validation.json": "4171225bbfbe083503151444114c8ad8f00e6c3aeeb77e11448431aabe9e93fe",
+    "lab09/results/embeddings.json": "1898127b096334435cde8e2990e94bbe82885e0bf80353d790876f49948b0366",
+    "lab12/rules.json": "ca522d506b897dea466d17a8e3a6e9d3e1f8e4ad371ec8ef0d4ff81c71377c38"
+  }
+}
