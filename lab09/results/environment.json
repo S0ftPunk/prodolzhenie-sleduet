@@ -1,0 +1,50 @@
+{
+  "python": "3.12.14",
+  "system": "Windows",
+  "packages": {
+    "numpy": "2.2.6",
+    "onnxruntime": "1.22.1",
+    "tokenizers": "0.21.4"
+  },
+  "provider": "CPUExecutionProvider",
+  "threads": 1,
+  "idf_sha256": "f081827acc2ec6c9449c301494e2da830b46b1e3bb3bb92aafcf8684e1f98cac",
+  "inputs": {
+    "lab09/config.json": "d7912c45ac259412e634523b22261fc07a218a9a0223aa7c24cc486ef83a4859",
+    "lab09/experiment.py": "61053193009324e617e3eac22302f0a6d3e4d015f92abe017dc99c9b77fc79db",
+    "lab09/experiment_plan.md": "eb48b0a44c5413a49d0fab9c2c57922ba24f6534bcf41877359be41d7de54008",
+    "lab07/baseline.py": "a0bd05eb75c580461f90447ea5ceaf8bd7ce47a7d1881e2143ae3aa244af0b99",
+    "lab07/relevance_validation.json": "4171225bbfbe083503151444114c8ad8f00e6c3aeeb77e11448431aabe9e93fe",
+    "lab07/input_lr6/clean.json": "ef62e468e2be5fb7ca6058c4dee65b56f66ee7d105a2e70f39153c7a8508ef1a",
+    "lab07/input_lr6/split.json": "da90c9239410571036845eae38aa48b26f2de1798edf4a34e350d51003c23d66",
+    "lab07/input_lr6/lr6_pipeline.py": "13bfb2145cb5e92135cefc9ba9588ea86bf76953b011576166c090f5b4bdfe1e",
+    "lab07/input_lr6/data_card.json": "f7dd9071584862c4e0d78e8ce0d6610fd96003a7eae6c5ce172b422454c827bc"
+  },
+  "settings": {
+    "model": "tf-idf-cosine",
+    "fields": [
+      "title",
+      "text"
+    ],
+    "tokenization": "LR6: lowercase, ё to е, [а-яa-z0-9]+",
+    "tf": "1 + ln(count)",
+    "idf": "1 + ln((1 + train_size) / (1 + document_frequency))",
+    "fit_split": "train",
+    "evaluation_split": "validation",
+    "primary_k": 5,
+    "additional_k": 3,
+    "minimum_similarity": 0,
+    "tie_break": "article ID ascending",
+    "binary_relevance_grade": 2,
+    "ndcg_gain": "2**grade - 1",
+    "seed": null
+  },
+  "outputs": {
+    "baseline.csv": "d342a68e7d6d0f4e4fd85b0e843795dcdde3fde4c99752c4ca3712d0dfb63680",
+    "candidate.csv": "6fec4ae896f4ca2dc1c90418249e7e10797376a3f5227114823bfdcd75ca9ec1",
+    "baseline.json": "0567869b68fd66016121c3dd952d180afd29e0ccad80a4afa62ede0894d194d4",
+    "candidate.json": "7ee1d231115ecabfbb679b712a58850d732b9007983e1eea322dead10ab9d207",
+    "summary.json": "b5ec94b29717df7ebe209d8ba037f67d65d37a5cc2e1e076f39805a01329e7cb",
+    "embeddings.json": "1898127b096334435cde8e2990e94bbe82885e0bf80353d790876f49948b0366"
+  }
+}

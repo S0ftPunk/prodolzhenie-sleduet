@@ -1,0 +1,268 @@
+{
+  "A": {
+    "all": {
+      "queries": 6,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 6,
+        "precision_at_5": 2,
+        "ndcg_at_3": 6,
+        "recall_at_3": 2
+      },
+      "mean": {
+        "ndcg_at_5": 0.6058431217693115,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0
+      },
+      "no_same_story_queries": 4,
+      "no_same_story_with_results": 4,
+      "useful_at_3": 2,
+      "wrong_first": 4,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "бьюти": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 0,
+        "ndcg_at_3": 2,
+        "recall_at_3": 0
+      },
+      "mean": {
+        "ndcg_at_5": 0.43067655807339306,
+        "precision_at_5": null,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": null
+      },
+      "no_same_story_queries": 2,
+      "no_same_story_with_results": 2,
+      "useful_at_3": 0,
+      "wrong_first": 2,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "политика": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 2,
+        "ndcg_at_3": 2,
+        "recall_at_3": 2
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0
+      },
+      "no_same_story_queries": 0,
+      "no_same_story_with_results": 0,
+      "useful_at_3": 2,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "спорт": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 0,
+        "ndcg_at_3": 2,
+        "recall_at_3": 0
+      },
+      "mean": {
+        "ndcg_at_5": 0.38685280723454163,
+        "precision_at_5": null,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": null
+      },
+      "no_same_story_queries": 2,
+      "no_same_story_with_results": 2,
+      "useful_at_3": 0,
+      "wrong_first": 2,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "story": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 2,
+        "ndcg_at_3": 2,
+        "recall_at_3": 2
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0
+      },
+      "no_same_story_queries": 0,
+      "no_same_story_with_results": 0,
+      "useful_at_3": 2,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "context": {
+      "queries": 4,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 4,
+        "precision_at_5": 0,
+        "ndcg_at_3": 4,
+        "recall_at_3": 0
+      },
+      "mean": {
+        "ndcg_at_5": 0.40876468265396737,
+        "precision_at_5": null,
+        "ndcg_at_3": 0.0,
+        "recall_at_3": null
+      },
+      "no_same_story_queries": 4,
+      "no_same_story_with_results": 4,
+      "useful_at_3": 0,
+      "wrong_first": 4,
+      "empty": 0,
+      "invalid_lists": 0
+    }
+  },
+  "B": {
+    "all": {
+      "queries": 6,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 6,
+        "precision_at_5": 2,
+        "ndcg_at_3": 6,
+        "recall_at_3": 2
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0
+      },
+      "no_same_story_queries": 4,
+      "no_same_story_with_results": 4,
+      "useful_at_3": 6,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "бьюти": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 0,
+        "ndcg_at_3": 2,
+        "recall_at_3": 0
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": null,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": null
+      },
+      "no_same_story_queries": 2,
+      "no_same_story_with_results": 2,
+      "useful_at_3": 2,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "политика": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 2,
+        "ndcg_at_3": 2,
+        "recall_at_3": 2
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0
+      },
+      "no_same_story_queries": 0,
+      "no_same_story_with_results": 0,
+      "useful_at_3": 2,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "спорт": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 0,
+        "ndcg_at_3": 2,
+        "recall_at_3": 0
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": null,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": null
+      },
+      "no_same_story_queries": 2,
+      "no_same_story_with_results": 2,
+      "useful_at_3": 2,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "story": {
+      "queries": 2,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 2,
+        "precision_at_5": 2,
+        "ndcg_at_3": 2,
+        "recall_at_3": 2
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": 0.2,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": 1.0
+      },
+      "no_same_story_queries": 0,
+      "no_same_story_with_results": 0,
+      "useful_at_3": 2,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    },
+    "context": {
+      "queries": 4,
+      "evaluated_per_metric": {
+        "ndcg_at_5": 4,
+        "precision_at_5": 0,
+        "ndcg_at_3": 4,
+        "recall_at_3": 0
+      },
+      "mean": {
+        "ndcg_at_5": 1.0,
+        "precision_at_5": null,
+        "ndcg_at_3": 1.0,
+        "recall_at_3": null
+      },
+      "no_same_story_queries": 4,
+      "no_same_story_with_results": 4,
+      "useful_at_3": 4,
+      "wrong_first": 0,
+      "empty": 0,
+      "invalid_lists": 0
+    }
+  },
+  "delta_ndcg_at_5": 0.39415687823068846,
+  "checks": {
+    "delta_ndcg_at_5": true,
+    "ndcg_at_3": true,
+    "context_hits_at_3": true,
+    "recall_at_3": true,
+    "precision_at_5": true,
+    "invalid_lists": true
+  },
+  "H1": true
+}

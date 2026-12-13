@@ -1,0 +1,36 @@
+{
+  "experiment": "E01",
+  "data_version": "1.2-annotation-draft",
+  "baseline": "tf-idf-cosine",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "sha256": {
+    "onnx/model.onnx": "10f7a088420252b26caf819236ca2c9d2987afd0fc06fec7553b542a5655a05a",
+    "tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8"
+  },
+  "chunk_tokens": 96,
+  "overlap": 0,
+  "chunk_pooling": "mean",
+  "article_pooling": "length-weighted mean, L2",
+  "seed": null,
+  "selection_split": "validation",
+  "test_used": false,
+  "query_ids": [
+    "N003",
+    "N004",
+    "N007",
+    "N008",
+    "N021",
+    "N024"
+  ],
+  "primary_k": 5,
+  "additional_k": 3,
+  "acceptance": {
+    "delta_ndcg_at_5": 0.1,
+    "ndcg_at_3": 0.5,
+    "context_hits_at_3": 2,
+    "recall_at_3": 1,
+    "precision_at_5": 0.2,
+    "invalid_lists": 0
+  }
+}
