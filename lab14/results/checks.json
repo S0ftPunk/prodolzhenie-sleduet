@@ -1,0 +1,774 @@
+{
+  "rules": "1.0",
+  "inputs": {
+    "lab07/input_lr6/clean.json": "ef62e468e2be5fb7ca6058c4dee65b56f66ee7d105a2e70f39153c7a8508ef1a",
+    "lab07/relevance_validation.json": "4171225bbfbe083503151444114c8ad8f00e6c3aeeb77e11448431aabe9e93fe",
+    "lab09/results/embeddings.json": "1898127b096334435cde8e2990e94bbe82885e0bf80353d790876f49948b0366",
+    "lab12/rules.json": "ca522d506b897dea466d17a8e3a6e9d3e1f8e4ad371ec8ef0d4ff81c71377c38"
+  },
+  "components": {
+    "lab13/server.py": "0f10abdafb68b0cf8ed601b7ed9766356534a95ad10351b7237663468aa1a3af",
+    "lab12/workflow.py": "3c5333055377cfc857ddc05be49104306647aeb8564ba6b905ff6c4436151ea7",
+    "lab11/search.py": "e56586a09e182f86798d1ef7063282bda7793084fddbd9aa1feea22ba99bcf98",
+    "lab10/check_architecture.py": "9318d09b357349741c70ad1ec8cfbd79279a05402787487a7168a75550c0c241"
+  },
+  "counts": {
+    "normal": {
+      "all": {
+        "top3": 6,
+        "empty": 0,
+        "grade_zero": 14,
+        "returned": 20
+      },
+      "later": {
+        "top3": 3,
+        "empty": 2,
+        "grade_zero": 7,
+        "returned": 10
+      }
+    },
+    "fallback": {
+      "all": {
+        "top3": 2,
+        "empty": 0,
+        "grade_zero": 24,
+        "returned": 30
+      },
+      "later": {
+        "top3": 1,
+        "empty": 1,
+        "grade_zero": 12,
+        "returned": 15
+      }
+    }
+  },
+  "queries": {
+    "normal": {
+      "N003": {
+        "all": {
+          "status": "ok",
+          "ids": [
+            "N004",
+            "N007",
+            "N008"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Олимпиада в Токио"
+            ],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3
+          ]
+        },
+        "later": {
+          "status": "ok",
+          "ids": [
+            "N004",
+            "N007",
+            "N008"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Олимпиада в Токио"
+            ],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "N004": {
+        "all": {
+          "status": "ok",
+          "ids": [
+            "N003",
+            "N008",
+            "N007"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Олимпиада в Токио"
+            ],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3
+          ]
+        },
+        "later": {
+          "status": "no_matches",
+          "ids": [],
+          "grades": [],
+          "positive_in_top3": false,
+          "topics": [],
+          "rank_before_filter": []
+        }
+      },
+      "N007": {
+        "all": {
+          "status": "ok",
+          "ids": [
+            "N008",
+            "N003",
+            "N004",
+            "N024",
+            "N021"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Brexit"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "ok",
+          "ids": [
+            "N008",
+            "N004",
+            "N021"
+          ],
+          "grades": [
+            2,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Brexit"
+            ],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            3,
+            5
+          ]
+        }
+      },
+      "N008": {
+        "all": {
+          "status": "ok",
+          "ids": [
+            "N007",
+            "N003",
+            "N004",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Brexit"
+            ],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "later": {
+          "status": "ok",
+          "ids": [
+            "N004"
+          ],
+          "grades": [
+            0
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            []
+          ],
+          "rank_before_filter": [
+            3
+          ]
+        }
+      },
+      "N021": {
+        "all": {
+          "status": "ok",
+          "ids": [
+            "N024",
+            "N007"
+          ],
+          "grades": [
+            1,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2
+          ]
+        },
+        "later": {
+          "status": "no_matches",
+          "ids": [],
+          "grades": [],
+          "positive_in_top3": false,
+          "topics": [],
+          "rank_before_filter": []
+        }
+      },
+      "N024": {
+        "all": {
+          "status": "ok",
+          "ids": [
+            "N021",
+            "N007",
+            "N008"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3
+          ]
+        },
+        "later": {
+          "status": "ok",
+          "ids": [
+            "N021",
+            "N007",
+            "N008"
+          ],
+          "grades": [
+            1,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "fallback": {
+      "N003": {
+        "all": {
+          "status": "fallback",
+          "ids": [
+            "N007",
+            "N021",
+            "N008",
+            "N024",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            [],
+            [],
+            [],
+            [
+              "Олимпиада в Токио"
+            ]
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "fallback",
+          "ids": [
+            "N007",
+            "N021",
+            "N008",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            [],
+            [],
+            [
+              "Олимпиада в Токио"
+            ]
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            5
+          ]
+        }
+      },
+      "N004": {
+        "all": {
+          "status": "fallback",
+          "ids": [
+            "N008",
+            "N007",
+            "N024",
+            "N021",
+            "N003"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            [],
+            [],
+            [],
+            [
+              "Олимпиада в Токио"
+            ]
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "fallback",
+          "ids": [
+            "N021"
+          ],
+          "grades": [
+            0
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            []
+          ],
+          "rank_before_filter": [
+            4
+          ]
+        }
+      },
+      "N007": {
+        "all": {
+          "status": "fallback",
+          "ids": [
+            "N008",
+            "N021",
+            "N003",
+            "N004",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Brexit"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "fallback",
+          "ids": [
+            "N008",
+            "N021",
+            "N004"
+          ],
+          "grades": [
+            2,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Brexit"
+            ],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            4
+          ]
+        }
+      },
+      "N008": {
+        "all": {
+          "status": "fallback",
+          "ids": [
+            "N007",
+            "N021",
+            "N004",
+            "N003",
+            "N024"
+          ],
+          "grades": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positive_in_top3": true,
+          "topics": [
+            [
+              "Brexit"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "fallback",
+          "ids": [
+            "N021",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            2,
+            3
+          ]
+        }
+      },
+      "N021": {
+        "all": {
+          "status": "fallback",
+          "ids": [
+            "N007",
+            "N008",
+            "N003",
+            "N024",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "no_matches",
+          "ids": [],
+          "grades": [],
+          "positive_in_top3": false,
+          "topics": [],
+          "rank_before_filter": []
+        }
+      },
+      "N024": {
+        "all": {
+          "status": "fallback",
+          "ids": [
+            "N007",
+            "N003",
+            "N008",
+            "N021",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "later": {
+          "status": "fallback",
+          "ids": [
+            "N007",
+            "N003",
+            "N008",
+            "N021",
+            "N004"
+          ],
+          "grades": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "positive_in_top3": false,
+          "topics": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "rank_before_filter": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    }
+  },
+  "access": {
+    "normal": {
+      "rights_status": {
+        "listed": false,
+        "shown": [
+          "N007",
+          "N008"
+        ],
+        "as_source": 404,
+        "select": 404
+      },
+      "author_credit": {
+        "listed": false,
+        "shown": [
+          "N007",
+          "N008"
+        ],
+        "as_source": 404,
+        "select": 404
+      }
+    },
+    "fallback": {
+      "rights_status": {
+        "listed": false,
+        "shown": [
+          "N007",
+          "N021",
+          "N008",
+          "N024"
+        ],
+        "as_source": 404,
+        "select": 404
+      },
+      "author_credit": {
+        "listed": false,
+        "shown": [
+          "N007",
+          "N021",
+          "N008",
+          "N024"
+        ],
+        "as_source": 404,
+        "select": 404
+      }
+    }
+  },
+  "api": {
+    "host": "127.0.0.1",
+    "text_query": [
+      400,
+      "article_id_too_long"
+    ],
+    "missing": [
+      404,
+      "article_unavailable"
+    ],
+    "extra_field": [
+      400,
+      "invalid_fields"
+    ],
+    "wrong_role": [
+      403,
+      "editor_required"
+    ],
+    "escalation": [
+      201,
+      "pending_review"
+    ],
+    "frozen": [
+      409,
+      "review_pending"
+    ],
+    "exclude": [
+      201,
+      "excluded"
+    ],
+    "repeat_review": [
+      409,
+      "not_pending"
+    ],
+    "blocked": [
+      409,
+      "pair_excluded"
+    ],
+    "outage": [
+      503,
+      "indexes_unavailable"
+    ]
+  },
+  "dictionary": {
+    "Олимпиада в Токио 2020": [
+      "Олимпиада в Токио"
+    ],
+    "Tokyo Olympics 2020": [],
+    "Не про Brexit": [
+      "Brexit"
+    ],
+    "Токио 2020": []
+  }
+}
