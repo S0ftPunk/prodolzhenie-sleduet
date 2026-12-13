@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="name description" lang="ru">
+  <title id="name">Как редактор проверяет рекомендации</title>
+  <desc id="description">Поиск показывает допущенные статьи. Редактор выбирает материал или отправляет пару на проверку. Журнал хранит каждое действие отдельно от модели.</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#557771" d="M0 0 8 4 0 8Z"/></marker>
+    <style>
+      text {font-family:Arial,sans-serif;fill:#17383b;font-size:18px}
+      .k {font-size:15px;letter-spacing:1.6px;font-weight:bold;fill:#14665b}
+      .h {font-size:23px;font-weight:bold}
+      .arrow {stroke:#557771;stroke-width:2;fill:none;marker-end:url(#tip)}
+    </style>
+  </defs>
+  <rect width="1000" height="720" fill="#f8f6f0"/>
+  <text x="36" y="46" class="k">ПРОДОЛЖЕНИЕ СЛЕДУЕТ    /    ЛР 12</text>
+  <text x="34" y="92" style="font: bold 38px Georgia,serif">Как редактор проверяет рекомендации</text>
+  <g class="arrow">
+    <path d="M311 182H350"/><path d="M637 182H676"/>
+    <path d="M821 247V271H250V294"/><path d="M821 247V271H750V294"/>
+    <path d="M250 408V570"/><path d="M750 408V436"/><path d="M750 542V570"/>
+  </g>
+  <g transform="translate(36 119)">
+    <rect width="275" height="128" rx="9" fill="#e1ede7"/>
+    <text class="h" x="20" y="45">01   Запрос</text>
+    <text x="20" y="76">Редактор выбирает ID.</text>
+    <text x="20" y="100">Проверяем допуск.</text>
+  </g>
+  <g transform="translate(353 119)">
+    <rect width="284" height="128" rx="9" fill="#e1ede7"/>
+    <text class="h" x="20" y="45">02   Поиск</text>
+    <text x="20" y="76">Ищем по MiniLM.</text>
+    <text x="20" y="100">Резерв — TF-IDF.</text>
+  </g>
+  <g transform="translate(679 119)">
+    <rect width="285" height="128" rx="9" fill="#e1ede7"/>
+    <text class="h" x="20" y="45">03   Сверка</text>
+    <text x="20" y="76">Показываем источники,</text>
+    <text x="20" y="100">даты и подсказку о теме.</text>
+  </g>
+  <g transform="translate(36 297)">
+    <rect width="428" height="111" rx="9" fill="#d7eae3"/>
+    <text class="h" x="20" y="37">Редактор выбирает</text>
+    <text x="20" y="68">Добавляет материал в подборку</text>
+    <text x="20" y="92">или отклоняет его.</text>
+  </g>
+  <g transform="translate(536 297)">
+    <rect width="428" height="111" rx="9" fill="#f9e6d3"/>
+    <text class="h" x="20" y="37">Редактор сомневается</text>
+    <text x="20" y="68">Предлагает правку или просит проверить</text>
+    <text x="20" y="92">пару. Отбор приостанавливается.</text>
+  </g>
+  <g transform="translate(536 439)">
+    <rect width="428" height="103" rx="9" fill="#f9e6d3"/>
+    <text class="h" x="20" y="33">Проверяющий решает</text>
+    <text x="20" y="64">Сверяет источники, фиксирует решение</text>
+    <text x="20" y="88">и указывает причину.</text>
+  </g>
+  <text x="56" y="472" class="k">БЕЗ ДОПУСКА</text>
+  <text x="56" y="500">Статья скрыта.</text>
+  <text x="285" y="472" class="k">БЕЗ СОВПАДЕНИЙ</text>
+  <text x="285" y="500">Выдача пуста.</text>
+  <rect x="36" y="573" width="928" height="109" fill="#164b49" rx="9"/>
+  <text x="56" y="613" class="h" style="fill:white">Журнал SQLite сохраняет действия и решения</text>
+  <text x="56" y="649" style="fill:#e2f5ee">Отбор обновляется сразу. Перенос правок в новую версию разметки требует отдельной сверки.</text>
+</svg>

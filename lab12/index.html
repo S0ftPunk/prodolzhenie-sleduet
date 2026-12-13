@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Продолжение следует · Редакторская проверка</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#18353a;font:16px/1.5 Arial,sans-serif}
+main{width:min(980px,94%);margin:28px auto 60px}header,.line,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{border-top:5px solid;padding:14px 0 20px}
+h1,h2,h3{font-family:Georgia,serif;margin:0;line-height:1.18}
+h1{font-size:clamp(28px,5vw,46px);letter-spacing:-1px}h2{font-size:26px}h3{font-size:22px;margin:6px 0}
+small,.line,label{font-size:13px;font-weight:bold;letter-spacing:.03em;color:#466168}
+p{margin:6px 0;font-size:15px}a{color:#076359;text-underline-offset:3px}
+section{padding:18px 22px;background:#e5eee8;border-radius:6px;margin-bottom:20px}
+nav{display:flex;gap:4px;margin-bottom:14px}nav button{flex:1}
+button,select{font:inherit;padding:9px 13px;border-radius:5px;cursor:pointer;background:white;color:#1a4144;border:1px solid #8aaba4;max-width:100%}
+button{font-weight:bold;font-size:14px}button:hover,select:hover{border-color:#026357}
+button.active,button.primary{color:white;background:#08625b;border-color:#08625b}
+button.primary:hover{background:#054c45}button.danger{color:#8b3523;border-color:#be988d}
+#source{display:block;width:100%;margin:7px 0 9px}
+article{border-top:1px solid #b1c3bd;padding:20px 2px}
+.dec{padding:6px 10px;background:#e5eee8;border-radius:4px;color:#0b5b51}
+.warn,#notice:not(:empty){padding:10px 13px;border-left:4px solid #af522f;background:#ffedd6;color:#783312;margin:10px 0}
+.actions{gap:8px;margin-top:13px}.actions select{font-size:14px}details{font-size:14px;margin-top:7px}
+summary{cursor:pointer;color:#436267}#short{padding-top:12px;border-top:1px solid #c1d2c8;margin-top:14px}
+#caption{margin-bottom:13px}.knowledge{color:#215954;margin-top:12px}
+footer{border-top:2px solid;font-size:13px;padding-top:12px}
+@media(max-width:580px){section{padding:12px}nav button{padding:9px 5px}h3{font-size:20px}.actions>*{flex:1 1 44%}}
+</style></head>
+<body><main>
+<header><h1>Продолжение следует</h1><small>ПРОВЕРКА СВЯЗЕЙ / ЛР 12</small></header>
+<nav><button id="editor" class="active">Редактор</button><button id="reviewer">Проверяющий</button></nav>
+<section id="query"><label for="source">Исходная публикация</label><select id="source"></select>
+<div id="credit"></div><p id="short"></p></section>
+<div id="notice" role="status"></div><div class="line"><h2 id="heading">Кандидаты для проверки</h2><span id="mode"></span></div>
+<p id="caption"></p><div id="list"></div>
+<footer>Учебные роли без авторизации. Решения хранятся на этом компьютере отдельно от модели.</footer>
+</main><script src="/desk.js"></script></body></html>
