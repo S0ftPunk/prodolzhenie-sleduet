@@ -47,7 +47,7 @@ def render(folder):
         for n in range(11):
             d.rectangle((38+94*n,610,121+94*n,616),fill=green if n<=index else "#d2ded9")
         frames.append(bg)
-    frames[0].save(folder/"walkthrough.gif",save_all=True,append_images=frames[1:],
+    frames[0].save(folder/"protocol.gif",save_all=True,append_images=frames[1:],
                    duration=durations,loop=0,disposal=2)
 
 
