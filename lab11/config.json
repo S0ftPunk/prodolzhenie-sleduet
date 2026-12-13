@@ -1,0 +1,15 @@
+{
+  "module_version": "1.0.0",
+  "data_version": "1.2-annotation-draft",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "fallback_version": "tfidf-lr7-1.0",
+  "k": 5,
+  "max_id_chars": 4,
+  "id_pattern": "N[0-9]{3}",
+  "max_body_bytes": 4096,
+  "host": "127.0.0.1",
+  "port": 8765,
+  "timeout_seconds": 5,
+  "manifest_sha256": "9eaa82c4e248e04832bac9f35b620a52521f9feb5dc2f8b752f507b11cfd4b17"
+}

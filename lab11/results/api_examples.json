@@ -1,0 +1,958 @@
+{
+  "python": "3.12.14",
+  "configuration": {
+    "module_version": "1.0.0",
+    "data_version": "1.2-annotation-draft",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "fallback_version": "tfidf-lr7-1.0",
+    "k": 5,
+    "max_id_chars": 4,
+    "id_pattern": "N[0-9]{3}",
+    "max_body_bytes": 4096,
+    "host": "127.0.0.1",
+    "port": 8765,
+    "timeout_seconds": 5,
+    "manifest_sha256": "9eaa82c4e248e04832bac9f35b620a52521f9feb5dc2f8b752f507b11cfd4b17"
+  },
+  "cases": [
+    {
+      "case": "normal",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N007"
+      },
+      "expected": {
+        "http": 200,
+        "result": "ok",
+        "ids": [
+          "N008",
+          "N003",
+          "N004",
+          "N024",
+          "N021"
+        ]
+      },
+      "http_status": 200,
+      "output": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.9155086584,
+            "rank": 1
+          },
+          {
+            "id": "N003",
+            "title": "Токио примет Олимпиаду 2020",
+            "published_at": "2013-09-08",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17923294",
+            "author_credit": "VOA News; участники Русских Викиновостей",
+            "license": "Public domain; вклады Викиновостей — CC BY 2.5",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=40957&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2585305295,
+            "rank": 2
+          },
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.216396957,
+            "rank": 3
+          },
+          {
+            "id": "N024",
+            "title": "Британские парфюмеры создали духи с ароматом знаменитого сыра",
+            "published_at": "2006-05-13",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17735762",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=11929791&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0927105504,
+            "rank": 4
+          },
+          {
+            "id": "N021",
+            "title": "L'Oreal представила устройство для создания индивидуальных оттенков помады",
+            "published_at": "2021-01-12",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17111102",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10601703&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0137903617,
+            "rank": 5
+          }
+        ],
+        "article_id": "N007",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "context",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N003"
+      },
+      "expected": {
+        "http": 200,
+        "result": "ok",
+        "ids": [
+          "N004",
+          "N007",
+          "N008"
+        ]
+      },
+      "http_status": 200,
+      "output": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.6243286276,
+            "rank": 1
+          },
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2585305295,
+            "rank": 2
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2476783938,
+            "rank": 3
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "spaces",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "  N021  "
+      },
+      "expected": {
+        "http": 200,
+        "result": "ok",
+        "ids": [
+          "N024",
+          "N007"
+        ]
+      },
+      "http_status": 200,
+      "output": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N024",
+            "title": "Британские парфюмеры создали духи с ароматом знаменитого сыра",
+            "published_at": "2006-05-13",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17735762",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=11929791&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.3415382194,
+            "rank": 1
+          },
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0137903617,
+            "rank": 2
+          }
+        ],
+        "article_id": "N021",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "empty",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": ""
+      },
+      "expected": {
+        "http": 400,
+        "result": "empty_article_id",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "empty_article_id",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "blank",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "   "
+      },
+      "expected": {
+        "http": 400,
+        "result": "empty_article_id",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "empty_article_id",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "long",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N0003"
+      },
+      "expected": {
+        "http": 400,
+        "result": "article_id_too_long",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "article_id_too_long",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "number",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": 42
+      },
+      "expected": {
+        "http": 400,
+        "result": "article_id_must_be_string",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "article_id_must_be_string",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "null",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": null
+      },
+      "expected": {
+        "http": 400,
+        "result": "article_id_must_be_string",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "article_id_must_be_string",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "array",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": [],
+      "expected": {
+        "http": 400,
+        "result": "object_required",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "object_required",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {},
+      "expected": {
+        "http": 400,
+        "result": "article_id_required",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "article_id_required",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "extra",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N003",
+        "k": 1
+      },
+      "expected": {
+        "http": 400,
+        "result": "unexpected_field",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "unexpected_field",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "format",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "n003"
+      },
+      "expected": {
+        "http": 400,
+        "result": "invalid_article_id",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "invalid_article_id",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "synonym",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "Игры в Токио"
+      },
+      "expected": {
+        "http": 400,
+        "result": "article_id_too_long",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "article_id_too_long",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "english",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "Tokyo Olympics"
+      },
+      "expected": {
+        "http": 400,
+        "result": "article_id_too_long",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "article_id_too_long",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "unknown",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N999"
+      },
+      "expected": {
+        "http": 404,
+        "result": "article_unavailable",
+        "ids": []
+      },
+      "http_status": 404,
+      "output": {
+        "status": "unavailable",
+        "error": "article_unavailable",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "outside",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N001"
+      },
+      "expected": {
+        "http": 404,
+        "result": "article_unavailable",
+        "ids": []
+      },
+      "http_status": 404,
+      "output": {
+        "status": "unavailable",
+        "error": "article_unavailable",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "bad_json",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "raw_body": "{\"article_id\":",
+      "expected": {
+        "http": 400,
+        "result": "invalid_json",
+        "ids": []
+      },
+      "http_status": 400,
+      "output": {
+        "status": "invalid_input",
+        "error": "invalid_json",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "large_body",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "raw_body": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ",
+      "expected": {
+        "http": 413,
+        "result": "body_too_large",
+        "ids": []
+      },
+      "http_status": 413,
+      "output": {
+        "status": "invalid_input",
+        "error": "body_too_large",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "content_type",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "text/plain",
+      "input": {
+        "article_id": "N003"
+      },
+      "expected": {
+        "http": 415,
+        "result": "json_required",
+        "ids": []
+      },
+      "http_status": 415,
+      "output": {
+        "status": "invalid_input",
+        "error": "json_required",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "path",
+      "setup": "standard",
+      "method": "POST",
+      "path": "/other",
+      "content_type": "application/json",
+      "input": {},
+      "expected": {
+        "http": 404,
+        "result": "not_found",
+        "ids": []
+      },
+      "http_status": 404,
+      "output": {
+        "status": "invalid_input",
+        "error": "not_found",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "method",
+      "setup": "standard",
+      "method": "GET",
+      "path": "/search",
+      "content_type": "application/json",
+      "raw_body": "",
+      "expected": {
+        "http": 405,
+        "result": "method_not_allowed",
+        "ids": []
+      },
+      "http_status": 405,
+      "output": {
+        "status": "invalid_input",
+        "error": "method_not_allowed",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "blocked",
+      "setup": "block_N004",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N003"
+      },
+      "expected": {
+        "http": 200,
+        "result": "ok",
+        "ids": [
+          "N007",
+          "N008"
+        ]
+      },
+      "http_status": 200,
+      "output": {
+        "status": "ok",
+        "mode": "minilm",
+        "items": [
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2585305295,
+            "rank": 1
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2476783938,
+            "rank": 2
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "blocked_source",
+      "setup": "block_N004",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N004"
+      },
+      "expected": {
+        "http": 404,
+        "result": "article_unavailable",
+        "ids": []
+      },
+      "http_status": 404,
+      "output": {
+        "status": "unavailable",
+        "error": "article_unavailable",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "empty_pool",
+      "setup": "only_N003",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N003"
+      },
+      "expected": {
+        "http": 200,
+        "result": "no_matches",
+        "ids": []
+      },
+      "http_status": 200,
+      "output": {
+        "status": "no_matches",
+        "mode": "minilm",
+        "items": [],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "fallback",
+      "setup": "no_dense",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N003"
+      },
+      "expected": {
+        "http": 200,
+        "result": "fallback",
+        "ids": [
+          "N007",
+          "N021",
+          "N008",
+          "N024",
+          "N004"
+        ]
+      },
+      "http_status": 200,
+      "output": {
+        "status": "fallback",
+        "mode": "tfidf",
+        "items": [
+          {
+            "id": "N007",
+            "title": "Совет ЕС принял ряд мер на случай «жесткого» Brexit",
+            "published_at": "2019-03-19",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576269",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10760049&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.2065698512,
+            "rank": 1
+          },
+          {
+            "id": "N021",
+            "title": "L'Oreal представила устройство для создания индивидуальных оттенков помады",
+            "published_at": "2021-01-12",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17111102",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10601703&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1584628281,
+            "rank": 2
+          },
+          {
+            "id": "N008",
+            "title": "Евросоюз подготовился к «жесткому» Brexit",
+            "published_at": "2019-03-25",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17576192",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=10753084&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1525147519,
+            "rank": 3
+          },
+          {
+            "id": "N024",
+            "title": "Британские парфюмеры создали духи с ароматом знаменитого сыра",
+            "published_at": "2006-05-13",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17735762",
+            "author_credit": "NEWSru.com; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=11929791&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.1512599584,
+            "rank": 4
+          },
+          {
+            "id": "N004",
+            "title": "Олимпиада-2020 в Токио может пройти в сокращенном формате",
+            "published_at": "2020-06-04",
+            "revision_url": "https://ru.wikinews.org/w/index.php?oldid=17240126",
+            "author_credit": "Metaratings.ru; Виталий Ошовский; участники Русских Викиновостей",
+            "license": "CC BY 4.0",
+            "license_urls": [
+              "https://creativecommons.org/licenses/by/2.5/",
+              "https://creativecommons.org/licenses/by/4.0/"
+            ],
+            "rights_status": "allowed_with_attribution",
+            "history_url": "https://ru.wikinews.org/w/index.php?curid=8096756&action=history",
+            "processing_note": "Извлечение опубликованного текста из HTML; удалены дата, изображения с подписями, навигация, комментарии, технические пометки Wayback и раздел источников; сохранены формулировки, цитаты, списки и порядок абзацев.",
+            "score": 0.0847871701,
+            "rank": 5
+          }
+        ],
+        "article_id": "N003",
+        "module_version": "1.0.0",
+        "data_version": "1.2-annotation-draft",
+        "k": 5,
+        "model": "tf-idf-cosine",
+        "model_version": "tfidf-lr7-1.0",
+        "human_decision_required": true
+      },
+      "passed": true
+    },
+    {
+      "case": "both_down",
+      "setup": "no_indexes",
+      "method": "POST",
+      "path": "/search",
+      "content_type": "application/json",
+      "input": {
+        "article_id": "N003"
+      },
+      "expected": {
+        "http": 503,
+        "result": "indexes_unavailable",
+        "ids": []
+      },
+      "http_status": 503,
+      "output": {
+        "status": "search_unavailable",
+        "error": "indexes_unavailable",
+        "items": [],
+        "human_decision_required": true
+      },
+      "passed": true
+    }
+  ]
+}
