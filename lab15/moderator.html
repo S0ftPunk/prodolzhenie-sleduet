@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЛР 15 · Наблюдения</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6ef;color:#143536;font:16px/1.5 system-ui;margin:0}
+main{width:min(920px,94%);margin:26px auto}h1,h2{font-family:Georgia,serif;line-height:1.2}
+h1{border-top:5px solid #17413e;padding-top:22px;font-size:36px;margin-bottom:8px}h2{margin-top:0}
+section{padding:21px;background:white;border:1px solid #b6ccc5;border-radius:8px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));gap:10px 20px}
+select,textarea,button,a,input{font:inherit;padding:9px;border-radius:4px}select,textarea,input{background:#fcfcfa;border:1px solid #98aca6;display:block;width:100%;margin-top:5px}textarea{min-height:75px}
+button,a{cursor:pointer;background:#09675d;color:white;border:0;text-decoration:none;padding:9px 15px}
+button:disabled,fieldset:disabled{opacity:.55}fieldset{border:0;margin:0;padding:0;min-width:0}fieldset:disabled{display:none}
+input[type=checkbox]{display:inline;width:auto}label{display:block;font-weight:600;font-size:14px}label *{font-weight:400}
+nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:15px 0}
+output{font:bold 23px monospace}small,summary{color:#36635b;font-weight:bold}details{margin:12px 0}summary{cursor:pointer}
+.warn{background:#fff0d4;padding:10px;border-left:4px solid #b96635}#status{font-weight:bold}
+</style></head>
+<body><main>
+<small>ПРОДОЛЖЕНИЕ СЛЕДУЕТ &nbsp; / &nbsp; ЛР 15</small>
+<h1>Лист наблюдений</h1>
+<p>Эта вкладка только для ведущего. Участнику показывайте отдельное окно с приложением. Для каждой встречи заново запустите программу.</p>
+<section><h2>До начала</h2>
+<p>«Я проверяю, удобно ли искать связанные новости. Участие добровольное, можно остановиться в любой момент. Я запишу действия, время и ответы без имени. Аудио и видео не записываю. В отчёт попадут обезличенные выводы. Заметки удалю через 30 дней после защиты. Вы согласны?»</p>
+<label><input id="consent" type="checkbox"> Получено согласие на участие и обезличенные заметки</label>
+</section>
+<fieldset disabled id="study">
+<div class="grid"><label>Код встречи<select id="code"><option value="">Выберите код</option><option>U1</option><option>U2</option><option>U3</option><option>U4</option><option>U5</option></select></label>
+<label>Опыт подбора источников<select id="role"><option value="">Выберите область</option><option>Редакция или журналистика</option><option>Студенческое медиа</option><option>Подготовка обзоров и подборок</option></select></label></div>
+<p class="warn">Не записывайте имена, названия организаций, адреса и контакты. Сначала фиксируйте действие, затем объяснение. Перед каждым заданием открывайте страницу заново.</p>
+<div id="tasks"></div>
+<section><h2>После заданий</h2>
+<label>Что означает число рядом со словом «Сходство»? Как проверить связь событий?<textarea id="score"></textarea></label>
+<label>Что было непонятно? Что хотелось бы поменять?<textarea id="suggest"></textarea></label>
+<label>Как участник отличает пустой список от сбоя?<textarea id="reason"></textarea></label>
+<p>Предварительно прочитайте заметки и уберите личные сведения. При отзыве согласия закройте страницу без сохранения.</p>
+<button id="save">Скачать заметки в Markdown</button><p id="status" role="status"></p></section>
+</fieldset></main>
+<script>
+const tasks=/*TASKS*/[];
+const $=id=>document.getElementById(id);
+$("consent").onchange=()=>{$("study").disabled=!$("consent").checked};
+if(!tasks.length)$("status").textContent="Запустите start_windows.cmd для загрузки заданий.";
+const rows=tasks.map(t=>{
+ const s=document.createElement("section");$("tasks").append(s);
+ const q=sel=>s.querySelector(sel);
+ s.innerHTML='<small>'+t.id+' · '+t.seconds+' с</small><h2>'+t.title+'</h2><p>'+t.prompt+'</p><nav></nav>'+
+ '<nav><output>0 с</output><button class="start">Старт</button><button class="stop" disabled>Стоп</button></nav>'+
+ '<details><summary>Критерий для ведущего</summary><p>'+t.criterion+'</p></details>'+
+ '<div class="grid"><label>Итог<select class="outcome"><option>Не начато</option><option>Самостоятельно</option><option>После помощи</option><option>Не выполнено</option><option>Лимит</option><option>Прервано</option></select></label>'+
+ '<label>Время, с<input type="number" min="0" max="'+t.seconds+'" step="1" class="elapsed"></label></div>';
+ t.urls.forEach((url,i)=>{const a=document.createElement("a");a.textContent=t.urls.length===1?"Открыть задание":"Страница "+(i?"Б":"А");a.href=url;a.target="_blank";a.rel="noopener noreferrer";q("nav").append(a)});
+ const fields=["Действия по порядку, выбранный ID, открытие источника","Ошибки или вопросы","Помощь ведущего и момент вмешательства","Слова участника (пересказ)","Дословная цитата, если записана точно","Моя интерпретация"];
+ const grid=document.createElement("div");grid.className="grid";s.append(grid);
+ fields.forEach(name=>{const label=document.createElement("label");label.textContent=name;label.append(document.createElement("textarea"));grid.append(label)});
+ let timer=null,start=0;
+ const stop=()=>{clearInterval(timer);timer=null;q(".stop").disabled=true};
+ function tick(){
+   const n=Math.min(t.seconds,Math.floor((performance.now()-start)/1000));
+   q(".elapsed").value=n;q("output").textContent=n+" с";
+   if(n>=t.seconds){q(".outcome").value="Лимит";stop()}
+ }
+ q(".start").onclick=()=>{start=performance.now();q(".start").disabled=true;q(".stop").disabled=false;q(".outcome").value="Прервано";timer=setInterval(tick,200);tick()};
+ q(".stop").onclick=()=>{tick();stop()};
+ return ()=>{const n=q(".elapsed"),result=q(".outcome").value;
+   if(timer!==null||!n.checkValidity()||(result!=="Не начато"&&!n.value)||(result==="Лимит"&&Number(n.value)!==t.seconds)||(result==="Самостоятельно"&&Number(n.value)>=t.seconds)||(result==="Не начато"&&n.value))throw Error(t.id+" — остановите таймер, проверьте время и выберите итог.");
+   const values=[...s.querySelectorAll("textarea")].map(x=>x.value.trim());
+   if(result!=="Не начато"&&!values[0])throw Error(t.id+" — запишите наблюдаемые действия.");
+   if(result==="После помощи"&&!values[2])throw Error(t.id+" — укажите, чем помогли.");
+   return ["## "+$("code").value+"-"+t.id+" · "+t.title,result+" · "+(n.value?n.value+" с":"время не записано"),...fields.map((f,i)=>"**"+f+"**\n\n"+(values[i]||"—"))].join("\n\n");
+ };
+});
+function report(){
+ if(!tasks.length||!$("consent").checked||!$("code").value||!$("role").value)throw Error("Проверьте согласие, код, опыт и запуск формы.");
+ if([...document.querySelectorAll(".outcome")].every(s=>s.value==="Не начато"))throw Error("Сначала запишите результат хотя бы одного задания.");
+ return ["# "+$("code").value+" · "+$("role").value,"Устное согласие получено.",...rows.map(f=>f()),"## После заданий",...["score","suggest","reason"].map(k=>"**"+$(k).parentNode.firstChild.textContent+"**\n\n"+($(k).value.trim()||"—"))].join("\n\n");
+}
+$("save").onclick=()=>{try{
+ const data=report();const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"text/markdown;charset=utf-8"}));
+ a.download="LR15-"+$("code").value+".md";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+ $("status").textContent="Проверьте загрузки браузера. Не публикуйте сырые заметки.";
+}catch(e){$("status").textContent=e.message}};
+</script></body></html>
