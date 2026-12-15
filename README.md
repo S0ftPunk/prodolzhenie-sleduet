@@ -2,6 +2,10 @@
 
 Учебный проект Вищуновой Анастасии. Цель — помочь редактору найти в архиве публикации об одном событии и отобрать сюжеты, которые стоит развить. Прототип ищет похожие новости по заголовкам и полным текстам. Редактор сверяет даты и источники, отбирает материалы и передаёт спорные пары на проверку.
 
+**[ЛР № 16. Защита проекта](lab16/)** · [Презентация](lab16/defense.pptx) · [Портфолио ЛР № 1–15](lab16/portfolio.md) · [Мой вклад](lab16/contribution.md) · [Видео демонстрации](lab13/results/demo.mp4)
+
+На защите я показываю, как сохранить новость о Токио и почему при поиске предыстории Brexit первой может оказаться статья об Олимпиаде. Чтобы посмотреть материалы без установки Python, [скачайте проект](https://github.com/S0ftPunk/prodolzhenie-sleduet/archive/refs/heads/main.zip), распакуйте архив и откройте `lab16/index.html` в браузере.
+
 **[ЛР № 15. Проверка альфа-версии](lab15/)** · [Первая встреча с участником](lab15/session_u1.md) · [Задания для редактора](lab15/research_protocol.md) · [Проверка приложения](lab15/observations.md) · [Предложения по улучшению](lab15/research_findings.md)
 
 **[ЛР № 14. Оценка рисков](lab14/)** · [Паспорт модели](lab14/model_card.md) · [Реестр рисков](lab14/risk_register.md) · [Примеры ошибок](lab14/failure_examples.md) · [Меры контроля](lab14/mitigations.md)
@@ -12,6 +16,7 @@
 
 | Режим | Запуск в Windows | Команда из корня проекта |
 |---|---|---|
+| [Показ на защите · ЛР № 16](lab16/README.md) | [lab16/start_windows.cmd](lab16/start_windows.cmd) | `python -m lab16.defense` |
 | [Форма ведущего с таймером · ЛР № 15](lab15/README.md) | [lab15/start_windows.cmd](lab15/start_windows.cmd) | `python -m lab15.session` |
 | [Поиск продолжений и сохранение подборки · ЛР № 13](lab13/README.md) | [lab13/start_windows.cmd](lab13/start_windows.cmd) | `python -m lab13.server --open` |
 | [Поиск с редакторской проверкой · ЛР № 12](lab12/README.md) | [lab12/start_windows.cmd](lab12/start_windows.cmd) | `python -m lab12.server --open` |
@@ -36,6 +41,7 @@
 | [ЛР № 13](lab13/) | Alpha-демонстратор. [Сценарий](lab13/walkthrough.md), [запуск и повтор записи](lab13/run_and_record.md), [терминальная запись](lab13/results/walkthrough.cast), [расшифровка](lab13/results/walkthrough.txt) и [ограничения](lab13/limitations.md) |
 | [ЛР № 14](lab14/) | [Model Card v1](lab14/model_card.md), [реестр восьми рисков](lab14/risk_register.md), [разбор ошибок](lab14/failure_examples.md), [меры контроля](lab14/mitigations.md) и [результаты проверок](lab14/results/checks.json) |
 | [ЛР № 15](lab15/) | [Протокол исследования](lab15/research_protocol.md), [результаты первой встречи](lab15/session_u1.md), [бланк наблюдений](lab15/session_notes.md), [проверка интерфейса](lab15/observations.md), [приоритеты улучшений](lab15/research_findings.md) и [дополнение к реестру рисков](lab15/documentation_update.md) |
+| [ЛР № 16](lab16/) | [Презентация](lab16/defense.pptx), [текст выступления](lab16/defense_slides.md), [портфолио](lab16/portfolio.md), [карта вклада](lab16/contribution.md), [вопросы к защите и план эксперимента](lab16/rehearsal.md) |
 
 ## Запуск ЛР № 7
 
